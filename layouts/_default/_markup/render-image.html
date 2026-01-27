@@ -1,0 +1,191 @@
+{{/* 
+This render hook resolves each Markdown image to a Hugo resource (page, global, or remote) when possible, then:
+- If the intrinsic width W <= 480px and the image is local, it keeps the original asset and format with no responsive srcset/sizes. If W <= 480px and the image is remote, it converts it once to a local WebP at the original width without creating multiple sizes.
+- If W > 480px and the image is a non-SVG, it builds a per-image width list L from the global widths [480, 800, 1200, 1600] (all widths <= W plus the smallest width > W), generates WebP-only variants for each w in L via Resize, and uses the largest WebP variant as the canonical URL.
+- For these larger non-SVG images, it builds a srcset string from the generated WebP variants and a sizes attribute approximating Relearn’s layout, but only when the user has not provided srcset or sizes already.
+- Lightbox behavior is preserved by always passing a single canonical URL (original or largest WebP) into Relearn’s shortcodes/image.html, which continues to use that URL for both inline and lightbox images. Any responsive behavior comes solely from srcset/sizes passed via the attributes dict.
+- Relearn’s effects and semantics are preserved by keeping alt, title, and all existing attributes, re-attaching the original query/fragment to resource-based URLs so effect query parameters still work, adding loading="lazy" only as a default, and cleanly falling back to the original theme behavior whenever resource lookup or image processing cannot be safely applied.
+- add a param disableImageMultisizing=true to turn off this custom logic and fall back to Relearn’s standard logic: just use the image as-is for all screen sizes (no webp conversion, no resizing).
+*/}}
+
+{{- $id := "" -}}
+
+{{- if (site.Params.disableImageMultisizing | default false) }}
+  {{/* this is straight from hugo-theme-relearn/layouts/_default/_markup/render-image.html */}}
+  {{- partial "shortcodes/image.html" (dict
+    "page" .Page
+    "url" .Destination
+    "title" .Title
+    "alt" .Text
+    "id" $id
+    "attributes" .Attributes
+  ) }}
+{{- else -}}
+
+{{/* Start from the Markdown attributes, ensuring we have a mutable map. */}}
+{{- $attrs := .Attributes | default (dict) -}}
+
+{{/* Ensure loading=\"lazy\" unless the user explicitly set a loading attribute. */}}
+{{- if not (index $attrs "loading") }}
+  {{- $attrs = merge $attrs (dict "loading" "lazy") }}
+{{- end -}}
+
+{{- $hasSrcsetAttr := index $attrs "srcset" -}}
+{{- $hasSizesAttr := index $attrs "sizes" -}}
+
+{{/* Parse destination so we can resolve resources and preserve query/fragment for Relearn’s effects. */}}
+{{- $u := urls.Parse .Destination -}}
+{{- $path := strings.TrimPrefix "./" $u.Path -}}
+{{- $rawQuery := $u.RawQuery -}}
+{{- $fragment := $u.Fragment -}}
+{{- $isAbs := $u.IsAbs -}}
+
+{{/* Resource resolution: page resources -> global resources -> remote resources. */}}
+{{- $res := "" -}}
+{{- $isRemote := false -}}
+
+{{- if not $isAbs }}
+  {{- with .PageInner.Resources.GetMatch $path }}
+    {{- $res = . -}}
+  {{- else }}
+    {{- with resources.GetMatch $path }}
+      {{- $res = . -}}
+    {{- end }}
+  {{- end }}
+{{- else }}
+  {{- $isRemote = true -}}
+  {{- with try (resources.GetRemote $u.String) }}
+    {{- if .Err }}
+      {{- /* Remote fetch failed; leave $res "" so we fall back to original behavior. */}}
+    {{- else }}
+      {{- with .Value }}
+        {{- $res = . -}}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+
+{{/* Default canonical URL: original destination string. We override when we can resolve/process a resource. */}}
+{{- $canonicalURL := .Destination -}}
+{{- $fromResource := false -}}
+{{- $srcsetValue := "" -}}
+{{- $sizesValue := "" -}}
+
+{{/* Only attempt image pipeline work if we have an image resource. */}}
+{{- if $res }}
+  {{- if eq $res.ResourceType "image" }}
+    {{- $mt := $res.MediaType -}}
+    {{- $isSVG := eq $mt.Type "image/svg+xml" -}}
+
+    {{- if $isSVG }}
+      {{/* SVGs are passed through unchanged: no WebP, no resizing, no srcset/sizes. */}}
+      {{- $canonicalURL = $res.RelPermalink -}}
+      {{- $fromResource = true -}}
+    {{- else }}
+      {{- $width := $res.Width -}}
+
+      {{- if gt $width 0 }}
+        {{- $targetWidths := slice 480 800 1200 1600 -}}
+        {{- $minTarget := index $targetWidths 0 -}}
+
+        {{- if le $width $minTarget }}
+          {{/* W <= 480: 
+                - Local images: keep original format and dimensions.
+                - Remote images: convert once to WebP at the original width, no responsive variants. */}}
+          {{- if $isRemote }}
+            {{- with $res.Resize (printf "%dx webp" $width) }}
+              {{- $res = . -}}
+            {{- end }}
+          {{- end }}
+          {{- $canonicalURL = $res.RelPermalink -}}
+          {{- $fromResource = true -}}
+
+        {{- else }}
+          {{/* W > 480: build widthList = all configured widths <= W plus the smallest configured width > W. */}}
+          {{- $widthList := slice -}}
+          {{- $extra := 0 -}}
+
+          {{- range $tw := $targetWidths }}
+            {{- if le $tw $width }}
+              {{- $widthList = $widthList | append $tw -}}
+            {{- else if eq $extra 0 }}
+              {{- $extra = $tw -}}
+            {{- end }}
+          {{- end }}
+
+          {{- if gt $extra 0 }}
+            {{- $widthList = $widthList | append $extra -}}
+          {{- end }}
+
+          {{/* Generate WebP-only derivatives at each width in widthList using Resize (no cropping). */}}
+          {{- $variants := slice -}}
+          {{- $largest := $res -}}
+
+          {{- range $i, $tw := $widthList }}
+            {{- with $res.Resize (printf "%dx webp" $tw) }}
+              {{- $variants = $variants | append . -}}
+              {{- if gt .Width $largest.Width }}
+                {{- $largest = . -}}
+              {{- end }}
+            {{- end }}
+          {{- end }}
+
+          {{- if gt (len $variants) 0 }}
+            {{/* Use the largest generated WebP as canonical URL for both inline and lightbox images. */}}
+            {{- $canonicalURL = $largest.RelPermalink -}}
+            {{- $fromResource = true -}}
+
+            {{/* Build srcset and sizes only if the user hasn't supplied them already. */}}
+            {{- if not $hasSrcsetAttr }}
+              {{- $entries := slice -}}
+              {{- range $variants }}
+                {{- $entries = $entries | append (printf "%s %dw" .RelPermalink .Width) -}}
+              {{- end }}
+              {{- $srcsetValue = delimit $entries ", " -}}
+            {{- end }}
+
+            {{- if not $hasSizesAttr }}
+              {{- $sizesValue = "(max-width: 48rem) 100vw, (max-width: 60rem) 70vw, 60rem" -}}
+            {{- end }}
+          {{- else }}
+            {{/* If no variants were produced for some reason, fall back to the original resource URL. */}}
+            {{- $canonicalURL = $res.RelPermalink -}}
+            {{- $fromResource = true -}}
+          {{- end }}
+        {{- end }}
+      {{- end }}
+    {{- end }}
+  {{- end }}
+{{- end }}
+
+{{/* If the URL comes from a resource RelPermalink, re-attach the original query and fragment so Relearn’s effects keep working. */}}
+{{- if $fromResource }}
+  {{- $uFinal := $canonicalURL -}}
+  {{- with $rawQuery }}
+    {{- $uFinal = printf "%s?%s" $uFinal . -}}
+  {{- end }}
+  {{- with $fragment }}
+    {{- $uFinal = printf "%s#%s" $uFinal . -}}
+  {{- end }}
+  {{- $canonicalURL = $uFinal -}}
+{{- end }}
+
+{{/* Merge generated srcset/sizes into the attributes map without overwriting user-provided values. */}}
+{{- if and (ne $srcsetValue "") (not $hasSrcsetAttr) }}
+  {{- $attrs = merge $attrs (dict "srcset" $srcsetValue) -}}
+{{- end -}}
+{{- if and (ne $sizesValue "") (not $hasSizesAttr) }}
+  {{- $attrs = merge $attrs (dict "sizes" $sizesValue) -}}
+{{- end -}}
+
+{{/* Delegate final HTML generation to hugo-theme-relearn's image partial, preserving all existing semantics. */}}
+{{- partial "shortcodes/image.html" (dict
+  "page" .Page
+  "url"  $canonicalURL
+  "title" .Title
+  "alt"   .Text
+  "id"    $id
+  "attributes" $attrs
+) }}
+
+{{- end -}}{{/* disableImageMultisizing not true */}}

@@ -1,0 +1,84 @@
+:root {
+  --PRIMARY-color: #4633af; /* brand primary color */
+  --SECONDARY-color: rgba(108, 140, 227, 1); /* brand secondary color */
+  --ACCENT-color: #c0c000; /* brand accent color, used for search highlights */
+
+  --MAIN-TEXT-color: #f1f1f8; /* text color of content and titles */
+  --MAIN-BG-color: #2f2c3d; /* background color of content */
+  --MAIN-TITLES-TEXT-color: rgba(255, 255, 255, 1); /* text color of titles and transparent box titles */
+  --MAIN-LINK-color: #00c9db; /* links in main content area */
+  --MAIN-LINK-HOVER-color: #80e7ef; /* hovered link color of content */
+  --TOPBAR-LINK-color: rgba(108, 140, 227, 1); /* color of icons and breadcrumb text in top bar */
+  --MAIN-TOPBAR-BORDER-color: rgba(71, 71, 71, 1); /* border color between topbar and content */
+
+/*  --CODE-theme: relearn-dark; /* name of the chroma stylesheet file */
+  --CODE-BLOCK-color: #f1f1f8; /* fallback text color of block code; should be adjusted to your selected chroma style */
+  --CODE-BLOCK-BG-color: #262431; /* fallback background color of block code; should be adjusted to your selected chroma style */
+  --CODE-BLOCK-BORDER-color: #3a374a; /* border color of block code */
+  --CODE-INLINE-color: #8580ff; /* text color of inline code */
+  --CODE-INLINE-BG-color: #000; /* background color of inline code */
+  --CODE-INLINE-BORDER-color: rgba(70, 70, 70, 1); /* border color of inline code */
+
+  --BROWSER-theme: dark; /* name of the theme for browser scrollbars of the main section */
+  --MERMAID-theme: dark; /* name of the default Mermaid theme for this variant, can be overridden in hugo.toml */
+  --OPENAPI-theme: dark; /* name of the default OpenAPI theme for this variant, can be overridden in hugo.toml */
+  --OPENAPI-CODE-theme: obsidian; /* name of the default OpenAPI code theme for this variant, can be overridden in hugo.toml */
+
+  --MENU-BORDER-color: #3a374a; /* border color between menu and content */
+  --MENU-TOPBAR-BORDER-color: #4633af; /* separator color of vertical line between menu and topbar */
+  --MENU-TOPBAR-SEPARATOR-color: rgba(241,241,248,0.15); /* separator color of vertical line between menu and topbar */
+
+  --MENU-HEADER-color: #00c9db; /* color of menu header (title of page in upper left corner) */
+  --MENU-HEADER-BG-color: #4633af; /* background color of menu header */
+  --MENU-HEADER-BORDER-color: #4633af; /* border color between menu header and menu */
+
+  --MENU-SEARCH-color: rgba(224, 224, 224, 1); /* text and icon color of search box */
+  --MENU-SEARCH-BG-color: rgba(255,255,255,0.12); /* background color of search box */
+  --MENU-SEARCH-BORDER-color: rgba(255,255,255,0.22); /* border color of search box */
+
+  --MENU-HOME-LINK-color: #00c9db; /* upper left home box: title and/or home button color */
+  --MENU-HOME-LINK-HOVER-color: rgba(0, 0, 0, 1); /* hovered home button color if configured */
+  --MENU-HOME-TOP-SEPARATOR-color: rgba(71, 71, 71, 0.66); /* separator color between menu search box and home menu */
+  --MENU-HOME-SEPARATOR-color: rgba(71, 71, 71, 0.66); /* separator color between home menus */
+  --MENU-HOME-BOTTOM-SEPARATOR-color: rgba(255,255,255,.12); /* separator color between home menu and menu */
+
+  --MENU-SECTIONS-BG-color: #262431; /* background of the menu; this is NOT just a color value but can be a complete CSS background definition including gradients, etc. */
+  --MENU-SECTIONS-ACTIVE-BG-color: rgba(50, 50, 50, 1); /* background color of the active menu section */
+  --MENU-SECTIONS-LINK-color: #f1f1f8; /* link color of menu topics */
+  --MENU-SECTIONS-LINK-HOVER-color: #80e7ef; /* hovered link color of menu topics */
+  --MENU-SECTION-ACTIVE-CATEGORY-color: #00c9db; /* text color of the displayed menu topic */
+  --MENU-SECTION-ACTIVE-CATEGORY-BG-color: #2f2c3d; /* background color of the displayed menu topic */
+  --MENU-SECTION-SEPARATOR-color: rgba(96, 96, 96, 1); /* separator color between menu sections and menu footer */
+
+  --MENU-VISITED-color: rgba(72, 106, 201, 1); /* icon color of visited menu topics if configured */
+
+  --BOX-CAPTION-color: rgba(240, 240, 240, 1); /* text color of colored box ("BUTTON") labels */
+  --BOX-BG-color: #262431; /* background color of CARDS */
+  --BOX-TEXT-color: rgba(224, 224, 224, 1); /* text color inside TABS */
+}
+
+
+/* uncomment the below when editing to see the colors. don't forget to re-comment before committing! */
+/*:color-archive{
+--dark-denim-color: #262431;
+--denim-color: #2f2c3d;
+--light-denim-color: #3a374a;
+--MAIN-LINK-HOVER-color: rgba(147, 176, 255, 1);
+--SELECTION-color: rgba(0,201,219,.25);
+--BUTTON-BG-HOVER-color: #5841c0;
+
+--purple: #4633af;
+--brighterpurple: #5f45ed;
+--evenbrighterpurple: #6f54ff;
+--purplecyan: #45c6ed;
+--cyan: #00c9db;
+--brightcyan: #80e7ef;
+--TABLE-HEADER-BG-color: #edeefa;
+--BORDER-color: #e5e7ee;
+--MAIN-LINK-color: #4633af;
+--MENU-SECTIONS-LINK-HOVER-color: #4633af;
+--MENU-SECTIONS-LINK-color: #2b2e39;
+--MENU-SECTION-ACTIVE-TEXT-color: #1a1b22;
+--MENU-BORDER-color: #e2e4ef;
+--MENU-BG-color: #f2f2f7;
+*/
