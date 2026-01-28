@@ -46,13 +46,15 @@ Visit this week's [**Lab page**](lab/) to see Lab details.
 
 > [!warning] **About your Documentation**
 > Make sure to document every step of the in-silico and lab experiments. Make sketches, screenshots, notes, drawings - anything that helps you - and others understand the experiment.
-> Your Documentation should help you - and others - to understand the topic. Don’t be afraid to add things that don’t work. Show your failures - and how you did overcome them. Your Documentation should be a description of the amazing journey you are on!
+> Your Documentation should help you - and others - to understand the topic. Don't be afraid to add things that don't work. Show your failures - and how you did overcome them. Your Documentation should be a description of the amazing journey you are on!
 
 <aside>
 Ethics, safety, and security are essential considerations throughout (and beyond!) this class. We have therefore designed the Class Assignment this week to give you a strong foundation, and then will ask you to reflect each week and in the design of your final project.
 </aside>
 
-### Class Assignment
+### Class Assignment &mdash; DUE AT START OF FEB 10 LECTURE
+
+{{% who-must-do MH="Required" CL="Required" %}}
 
 1. **First, describe a biological engineering application or tool you want to develop and why.** This could be inspired by an idea for your HTGAA class project and/or something for which you are already doing in your research, or something you are just curious about.
 2. **Next, describe one or more governance/policy goals related to ensuring that this application or tool contributes to an "ethical" future, like ensuring non-malfeasance (preventing harm). Break big goals down into two or more specific sub-goals.** Below is one example framework (developed in the context of synthetic genomics) you can choose to use or adapt, or you can develop your own. The example was developed to consider policy goals of ensuring safety and security, alongside other goals, like promoting constructive uses, but you could propose other goals for example, those relating to equity or autonomy.
@@ -110,12 +112,12 @@ As part of your final project, design one or more strategies to ensure that your
 
 <!-- You can put an X in place of the space in the [ ] below to mark them as checked, e.g. [X] -->
 
-- [ ] Open a Personal Notion Page (as covered in Recitation) and submit public link to your notion page to [this Google Form](https://forms.gle/fr3SrseQxvnFqSUF7).
+{{% who-must-do MH="Required" CL="Required" %}}
+- [ ] Start editing your Week 1 Homework on your web page (as covered in Recitation) and submit your edit.htgaa.org username on [this Google Form]().
 - [ ] Complete the Principles and Practices Assignment (as shown above)
 
-**Specifically for In-Person Students at MIT/Harvard**
-
-- [ ] Lab Training **(Failure to do so will jeopardize your acceptance)**
+{{% who-must-do MH="Required" CL="(Skip)" %}}
+- [ ] Lab Training **(Failure to do so will jeopardize your acceptance into the course)**
   - [ ] Complete Lab Specific Training in Person.
   - [ ] Complete Safety Training in Atlas
     - Navigate to [atlas.mit.edu](http://atlas.mit.edu) and on the right-hand side, click “Learning Center”
@@ -133,7 +135,7 @@ As part of your final project, design one or more strategies to ensure that your
 
 ### Governance & ethics
 - [Protein Design Meets Biosecurity](https://www.science.org/doi/epdf/10.1126/science.ado1671): A 2024 Science editorial by George Church and David Baker
-- [Synthetic Genomics: Options for Governance](https://www.jcvi.org/research/synthetic-genomics-options-governance) This is an older but useful report for thinking about a variety of options for the governance of biotechnology that inspired this week’s homework
+- [Synthetic Genomics: Options for Governance](https://www.jcvi.org/research/synthetic-genomics-options-governance) This is an older but useful report for thinking about a variety of options for the governance of biotechnology that inspired this week's homework
 - [US Presidential Commission on the Study of Bioethical Issues Report](https://bioethicsarchive.georgetown.edu/pcsbi/sites/default/files/PCSBI-Synthetic-Biology-Report-12.16.10_0.pdf): "New Directions: The Ethics of Synthetic Biology and Emerging Technologies” This report considers the ethics of biotechnology and other emerging technologies
 - [Global guidance framework for the responsible use of the life sciences](https://iris.who.int/bitstream/handle/10665/362313/9789240056107-eng.pdf?sequence=1): “Mitigating biorisks and governing dual-use research”  This World Health Organization report was issued after working groups from 2020-2022 and engendered much debate
 - [Bold Goals for U.S. Biotechnology and Biomanufacturing](https://www.whitehouse.gov/wp-content/uploads/2023/03/Bold-Goals-for-U.S.-Biotechnology-and-Biomanufacturing-Harnessing-Research-and-Development-To-Further-Societal-Goals-FINAL.pdf): “Harnessing Research and Development to Further Societal Goals”  This 2023 report from the U.S. White House was generated as the result of an Executive Order
@@ -142,4 +144,4 @@ As part of your final project, design one or more strategies to ensure that your
 - [Handbook for Community Biology Spaces](https://www.genspace.org/community-biology-biosafety-handbook): A handbook co-developed by community biolobabs, designed as a living document that can be updated and expanded by the community over time
 - [DIYBio Ask a biosafety expert](https://ask.diybio.org/) This page includes a portal where you can get your biosafety questions answered by professionals
 - [Synopsis of Biological Safety and Security Arrangements](https://centerforhealthsecurity.org/sites/default/files/2023-02/synopsisofbiologicalsafetyandsecurityarrangements-112915.pdf) (Gronvall & Rozo, 2015): This report describes biosafety and biosecurity rules and regulations in many countries
-- [Rooftop Solar and the Four Levers of Social Change](https://ethanzuckerman.com/2016/03/25/rooftop-solar-and-the-four-levers-of-social-change/): A blog post from Ethan Zuckerman considering different types of ways of regulating behavior, adopted in part from Lawrence Lessig’s book: Code 2.0, and explored in the context of energy consumption and production
+- [Rooftop Solar and the Four Levers of Social Change](https://ethanzuckerman.com/2016/03/25/rooftop-solar-and-the-four-levers-of-social-change/): A blog post from Ethan Zuckerman considering different types of ways of regulating behavior, adopted in part from Lawrence Lessig's book: Code 2.0, and explored in the context of energy consumption and production
