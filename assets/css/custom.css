@@ -19,19 +19,20 @@
 .notices-sidebyside {
   display: flex;
   gap: 1rem;
-  align-items: stretch;  /* optional but usually desirable */
+  align-items: stretch;          /* make all .box the same height */
 }
-/* Make each notice act as a vertical flex container */
+/* make each notice a vertical flex container */
 .notices-sidebyside > .box {
   flex: 1 1 0;        /* all notices share the row equally */
   display: flex !important;        /* override theme's display:block */
   flex-direction: column !important;
+  padding-bottom: 0 !important;  /* remove the bottom padding so the inner box can reach the edge */
 }
 /* Stretch the inner inset box to fill the notice */
 .notices-sidebyside > .box > .box-content {
   flex: 1 1 auto !important;       /* take all remaining height */
-  display: flex;                    /* so its children still flow nicely */
-  flex-direction: column;
+  height: auto !important;       /* override inline height="100%" if present */
+  display: block;                /* default is fine; can also be flex if you want */
 }
 
 /* Optional: remove extra bottom gap from first/last paragraphs */
