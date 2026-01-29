@@ -104,10 +104,12 @@ Global students: **htgaa2026-globalTAs@media.mit.edu**
 
 Reflecting on what you learned and did in class this week, outline any ethical concerns that arose, especially any that were new to you. Then propose any governance actions you think might be appropriate to address those issues. This should be included on your class page for this week.
 
+--------------------------------------------------------------------------------------------------------------------------------
+
 ### Assignment (Final Project) -- Due as part of your Final Project presentation (not Feb 10)
 
+{{% who-must-do MH="Required" CL="Required" %}}
 As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
-
 
 --------------------------------------------------------------------------------------------------------------------------------
 
@@ -124,6 +126,7 @@ Lab Training **(Failure to complete this will jeopardize your acceptance into th
 	* General Biosafety for Researchers (EHS00260w)
 	* Managing Hazardous Waste (EHS00501w)
 
+--------------------------------------------------------------------------------------------------------------------------------
 
 ### Assignment (Week 2 Lecture Prep) &mdash; DUE AT START OF FEB 10 LECTURE
 
