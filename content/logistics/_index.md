@@ -50,8 +50,8 @@ For registered MIT and Harvard students taking this class **in person** and
 {{% /tab %}}
 {{% tab title="Committed Listeners" %}}
 ***Committed Listeners*** are assessed on participation, homework, and final project presentation;
-those meeting the standards are awarded a **Certificate of Completion** at the end of the course.
-Contact your Global Node for grading details,
+those meeting the standards are awarded a signed **Certificate of Completion** at the end of the course.
+Contact your Global Node for grading details.
 {{% /tab %}}
 {{% /tabs %}}
 
