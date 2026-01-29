@@ -20,12 +20,12 @@
   display: flex;
   gap: 1rem;
   align-items: flex-start;         /* .box(es) can be different heights */
-/*  align-items: stretch;          /* make all .box the same height */
+/*  align-items: stretch;          /* make all .box the same height (but I can't get .box-content to stretch vertically) */
 }
 .notices-sidebyside > .box {
-  flex: 1 1 0;                     /* all notices share the row equally */
+  flex: 1 1 0;                     /* all notices share the horizontal space equally */
 }
-/* Stretch the inner inset box to fill the notice */
+/* Stretch the inner inset box to fill the notice -- doesn't seem to be needed...
 .notices-sidebyside > .box > .box-content {
   flex: 1 1 auto !important;       /* take all remaining height */
-}
+}*/
