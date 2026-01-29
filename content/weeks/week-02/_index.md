@@ -183,7 +183,7 @@ Also answer the following questions:
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-{{% expand "## {{% icon book-open %}} Reading & Resources" %}}
+{{% expand "## {{% icon book-open %}} Reading & Resources (click to expand)" "" %}}
 
 ### Resources
 * **DNA Sequencing at 40: Past, Present, and Future (2017)** Shendure, J., Balasubramanian, S., Church, G. *et al.* [https://doi.org/10.1038/nature24286](https://doi.org/10.1038/nature24286)
