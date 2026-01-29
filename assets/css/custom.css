@@ -19,7 +19,7 @@
 .notices-sidebyside {
   display: flex;
   gap: 1rem;
-/*  align-items: stretch;  /* optional but usually desirable */
+  align-items: stretch;  /* optional but usually desirable */
 }
 /* Make each notice act as a vertical flex container */
 .notices-sidebyside > .box {
@@ -34,10 +34,10 @@
   flex-direction: column;
 }
 
-/* Optional: remove extra bottom gap from first/last paragraphs *
+/* Optional: remove extra bottom gap from first/last paragraphs */
 .notices-sidebyside > .box > .box-content > :first-child {
   margin-top: 0;
 }
 .notices-sidebyside > .box > .box-content > :last-child {
   margin-bottom: 0;
-}*/
+}
