@@ -22,6 +22,8 @@ The Lecture recording will be posted here when Zoom releases it.
 {{% /notice %}}
 {{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
+Topics: Principles, Ethics, Practices.
+
 The Recitation recording and recitation slides will be posted here when Zoom releases it.
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
@@ -102,9 +104,10 @@ Reflecting on what you learned and did in class this week, outline any ethical c
 As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
 
 
-> [!info] **Questions?**
-> For MIT or Harvard students:  [htgaa2026-TAs@media.mit.edu](mailto:htgaa2026-TAs@media.mit.edu)
-> For Global students:  [htgaa2026-globalTAs@media.mit.edu](mailto:htgaa2026-globalTAs@media.mit.edu)
+{{% notice style="primary" icon="question" title="Questions?" %}}
+MIT / Harvard students: **htgaa2026-TAs@media.mit.edu**\
+Global students: **htgaa2026-globalTAs@media.mit.edu**
+{{% /notice %}}
 
 --------------------------------------------------------------------------------------------------------------------------------
 
