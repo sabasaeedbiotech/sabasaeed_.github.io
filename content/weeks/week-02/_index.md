@@ -183,7 +183,7 @@ Also answer the following questions:
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-## {{% icon book-open %}} Reading & Resources
+{{% expand "## {{% icon book-open %}} Reading & Resources" %}}
 
 ### Resources
 * **DNA Sequencing at 40: Past, Present, and Future (2017)** Shendure, J., Balasubramanian, S., Church, G. *et al.* [https://doi.org/10.1038/nature24286](https://doi.org/10.1038/nature24286)
@@ -233,3 +233,5 @@ Also answer the following questions:
     - [Molecular electronics sensors on a scalable semiconductor chip: A platform for single-molecule measurement of binding kinetics and enzyme activity (2022)](https://pubmed.ncbi.nlm.nih.gov/35074874/)
 - Review of genome editors (zinc finger nucleases, TALENs, CRISPR) at the time CRISPR was emerging as editing technology: [https://www.cell.com/trends/biotechnology/pdf/S0167-7799(13)00087-5.pdf](https://www.google.com/url?q=https://www.cell.com/trends/biotechnology/pdf/S0167-7799(13)00087-5.pdf&sa=D&source=editors&ust=1614110862097000&usg=AOvVaw3LFYNTJTsdHnC-C_uGbdme)
 - Clinical trials of genome-editing therapies: [https://www.nature.com/articles/d41573-020-00096-y](https://www.google.com/url?q=https://www.nature.com/articles/d41573-020-00096-y&sa=D&source=editors&ust=1614110862098000&usg=AOvVaw1hA22woWNw_Cv_pUDDoxig)
+
+{{% /expand %}}
