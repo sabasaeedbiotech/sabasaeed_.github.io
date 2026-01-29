@@ -4,9 +4,11 @@ linkTitle: "Week 2 (Feb 10)"
 weight: 120
 ---
 
-![cover image](featured-gel-art-crown.png)
+![cover image](featured-gel-art-crown.png?width=75vw)
 
 This week explores the **read–write–edit** toolkit: sequencing and synthesis workflows, restriction digests and gel electrophoresis, and early genome-editing frameworks.
+
+<!--more--><!--this marks the end of "description" text-->
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
@@ -46,18 +48,18 @@ Visit this week's [**Lab page**](lab/) to see Lab details.
 
 ## {{% icon list-ol %}} Homework &mdash; DUE AT START OF FEB 17 LECTURE
 
-### Documentation
+{{% notice style="primary" icon="question" title="Questions?" %}}
+MIT / Harvard students: htgaa2025-TAs@media.mit.edu\
+Global students: htgaa2025-globalTAs@media.mit.edu
+{{% /notice %}}
 
-{{% who-must-do MH="Required" CL="Required" %}}
+### Documentation
 
 Make sure to document every step of the in-silico and lab experiments. Make sketches, screenshots, notes, drawings - anything that helps you - and others understand the experiment.
 
 Your Documentation should help you - and others - to understand the topic. Don’t be afraid to add things that don’t work. Show your failures - and how you overcame them. Your Documentation should be a description of the amazing journey you are on!
 
-{{% notice style="primary" icon="question" %}}
-MIT / Harvard students: htgaa2025-TAs@media.mit.edu\
-Global students: htgaa2025-globalTAs@media.mit.edu
-{{% /notice %}}
+{{% who-must-do MH="Required" CL="Required" %}}
 
 ### Part 0: Basics of Gel Electrophoresis
 
@@ -109,8 +111,8 @@ The Central Dogma discussed in class and recitation describes the process in whi
 
 *[Example: Get to the original sequence of phage MS2 L-protein from its genome [phage MS2 genome - Nucleotide - NCBI](https://www.ncbi.nlm.nih.gov/nuccore/V00642)]*
 
-    Lysis protein DNA sequence\
-    `atggaaacccgattccctcagcaatcgcagcaaactccggcatctactaatagacgccggccattcaaacatgaggattacccatgtcgaagacaacaaagaagttcaactctttatgtattgatcttcctcgcgatctttctctcgaaatttaccaatcaattgcttctgtcgctactggaagcggtgatccgcacagtgacgactttacagcaattgcttacttaa`
+> Lysis protein DNA sequence\
+> `atggaaacccgattccctcagcaatcgcagcaaactccggcatctactaatagacgccggccattcaaacatgaggattacccatgtcgaagacaacaaagaagttcaactctttatgtattgatcttcctcgcgatctttctctcgaaatttaccaatcaattgcttctgtcgctactggaagcggtgatccgcacagtgacgactttacagcaattgcttacttaa`
 
 ***3.3.		Codon optimization.***
 
@@ -118,8 +120,8 @@ Once a nucleotide sequence of your protein is determined, you need to codon opti
 
 *[Example from [Codon Optimization Tool | Twist Bioscience](https://www.twistbioscience.com/resources/digital-tools/codon-optimization-tool) while avoiding Type IIs enzyme recognition sites BsaI, BsmBI, and BbsI]*
 
-    Lysis protein DNA sequence with Codon-Optimization\
-    `ATGGAAACCCGCTTTCCGCAGCAGAGCCAGCAGACCCCGGCGAGCACCAACCGCCGCCGCCCGTTCAAACATGAAGATTATCCGTGCCGTCGTCAGCAGCGCAGCAGCACCCTGTATGTGCTGATTTTTCTGGCGATTTTTCTGAGCAAATTCACCAACCAGCTGCTGCTGAGCCTGCTGGAAGCGGTGATTCGCACAGTGACGACCCTGCAGCAGCTGCTGACCTAA`
+> Lysis protein DNA sequence with Codon-Optimization\
+> `ATGGAAACCCGCTTTCCGCAGCAGAGCCAGCAGACCCCGGCGAGCACCAACCGCCGCCGCCCGTTCAAACATGAAGATTATCCGTGCCGTCGTCAGCAGCGCAGCAGCACCCTGTATGTGCTGATTTTTCTGGCGATTTTTCTGAGCAAATTCACCAACCAGCTGCTGCTGAGCCTGCTGGAAGCGGTGATTCGCACAGTGACGACCCTGCAGCAGCTGCTGACCTAA`
 
 ***3.4.		You have a sequence! Now what?***
 
@@ -142,7 +144,7 @@ What technologies could be used to produce this protein from your DNA? Describe 
 
 **(i) What DNA would you want to sequence (e.g., read) and why?**  This could be DNA related to human health (e.g. genes related to disease research), environmental monitoring (e.g., sewage waste water, biodiversity analysis), and beyond (e.g. DNA data storage, biobank).
 
-{{< figure src="image2.png" alt="" caption="DNA-based digital data storage technology. Source: Archives in DNA: Workshop Exploring Implications of an Emerging Bio-Digital Technology through Design Fiction - Scientific Figure on ResearchGate. Available from: [https://www.researchgate.net/figure/DNA-based-digital-data-storage-technology_fig1_353128454](https://www.researchgate.net/figure/DNA-based-digital-data-storage-technology_fig1_353128454) [accessed 11 Feb 2025]" >}}
+{{< figure src="image4.png" alt="" caption="DNA-based digital data storage technology. Source: Archives in DNA: Workshop Exploring Implications of an Emerging Bio-Digital Technology through Design Fiction - Scientific Figure on ResearchGate. Available from: [https://www.researchgate.net/figure/DNA-based-digital-data-storage-technology_fig1_353128454](https://www.researchgate.net/figure/DNA-based-digital-data-storage-technology_fig1_353128454) [accessed 11 Feb 2025]" >}}
 
 **(ii) In lecture, a variety of sequencing technologies were mentioned. What technology or technologies would you use to perform sequencing on your DNA and why?**  Also answer the following questions:
 
@@ -157,7 +159,7 @@ What technologies could be used to produce this protein from your DNA? Describe 
 
 *See some famous examples of DNA design*
 
-{{< figure src="image3.png" alt="" caption="DNA origami by Paul W. K. Rothemund, California Institute of Technology, 2004. 100 nanometers in diameter." >}}
+{{< figure src="image2.png" alt="" caption="DNA origami by Paul W. K. Rothemund, California Institute of Technology, 2004. 100 nanometers in diameter." >}}
 
 **(ii) What technology or technologies would you use to perform this DNA synthesis and why?** Also answer the following questions:
 
@@ -168,7 +170,7 @@ What technologies could be used to produce this protein from your DNA? Describe 
 
 (i) What DNA would you want to edit and why? In class, George shared a variety of ways to edit the genes and genomes of humans and other organisms. Such DNA editing technologies have profound implications for human health, development, and even human longevity and human augmentation. DNA editing is also already commonly leveraged for flora and fauna, for example in nature conservation efforts, (animal/plant restoration, de-extinction), or in agriculture (e.g. plant breeding, nitrogen fixation). What kinds of edits might you want to make to DNA (e.g., human genomes and beyond) and why?
 
-{{< figure src="image4.png" alt="" caption="Colossal, Biosciences Inc., biotechnology company that leverages genetic engineering to working to de-extinct various historic animals, such as the woolly mammoth." >}}
+{{< figure src="image3.png" alt="" caption="Colossal, Biosciences Inc., biotechnology company that leverages genetic engineering to working to de-extinct various historic animals, such as the woolly mammoth." >}}
 
 **(ii) What technology or technologies would you use to perform these DNA edits and why?** Also answer the following questions:
 
@@ -200,12 +202,9 @@ What technologies could be used to produce this protein from your DNA? Describe 
     - List of Cas editors and their PAM sites: [https://www.synthego.com/guide/how-to-use-crispr/pam-sequence](https://www.synthego.com/guide/how-to-use-crispr/pam-sequence)
 - Base Editors
     - Base editors contain a nicking or dead Cas9 enzyme fused to a deaminase.
-        
         a.) PAM requirement: Base editors contain a nicking or dead Cas9 enzyme fused to a deaminase. For designing your guide RNA for base editing you will therefore have a PAM requirement like you would have for any Cas9 experiment.
-        
         b.) Deamination window: An additional design constraint is that the sequence window in which deamination occurs is only a few base pairs long. You can find information on the deamination windows in the review below (even though some new editors are not included).
         - BE4 and ABE7.10 are good starting points and both use SpCas9 with NGG Pam requirement. Base editors with other PAM sites have been constructed too.
-        
     - Review of base editors (2018) including a list of all base editors, their editing window and PAM requirement: [https://www.nature.com/articles/s41576-018-0059-1?WT.feed_name=subjects_animal-biotechnology](https://www.google.com/url?q=https://www.nature.com/articles/s41576-018-0059-1?WT.feed_name%3Dsubjects_animal-biotechnology&sa=D&source=editors&ust=1614110862093000&usg=AOvVaw3eybCmsWKL-1Ane621y7Fz)
 - Other editors:
     - Prime editor [https://www.nature.com/articles/s41586-019-1711-4](https://www.google.com/url?q=https://www.nature.com/articles/s41586-019-1711-4&sa=D&source=editors&ust=1614110862094000&usg=AOvVaw0mH_SYjEmLvAR7nqU13r9h)
@@ -214,11 +213,8 @@ What technologies could be used to produce this protein from your DNA? Describe 
             - [https://www.nature.com/articles/s41551-020-00622-8](https://www.google.com/url?q=https://www.nature.com/articles/s41551-020-00622-8&sa=D&source=editors&ust=1614110862095000&usg=AOvVaw1FXWX5CaC7IvMDY_eL6yOP)
             - [http://pegfinder.sidichenlab.org/](https://www.google.com/url?q=http://pegfinder.sidichenlab.org/&sa=D&source=editors&ust=1614110862095000&usg=AOvVaw3nuDZ2II8wy6kN0GWJbOrg)
     - TALEN
-        
         For TALENs, you can assume no sequence restrictions -- One of the technology’s previous restrictions was a T starting base, but this has since been overcome. In contrast to the CRISPR/Cas technologies above, your DNA sequence is recognized through interactions between the DNA and the TALEN: each TAL in the array recognizes one base.
-        
-        Note: In order to introduce a double strand break, you will need to design to TALENs targeting the opposing strands.
-        
+        > Note: In order to introduce a double strand break, you will need to design to TALENs targeting the opposing strands.
         - Short guide: [https://www.addgene.org/talen/guide/](https://www.google.com/url?q=https://www.addgene.org/talen/guide/&sa=D&source=editors&ust=1614110862096000&usg=AOvVaw05Vf2VHca1UyBro_FKhKvW)
         - One of the available design resources: [https://tale-nt.cac.cornell.edu/node/add/talen](https://tale-nt.cac.cornell.edu/node/add/talen)
         - Directed evolution for overcoming starting base restriction:[https://academic.oup.com/nar/article/41/21/9779/1276340](https://www.google.com/url?q=https://academic.oup.com/nar/article/41/21/9779/1276340&sa=D&source=editors&ust=1614110862097000&usg=AOvVaw0OoFVBTrircqMktS8LmCv9)
