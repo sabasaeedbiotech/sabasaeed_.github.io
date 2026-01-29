@@ -202,7 +202,7 @@ Also answer the following questions:
 - CRISPR/Cas9
     - Short tutorial for designing gRNAs: [https://blog.addgene.org/how-to-design-your-grna-for-crispr-genome-editing](https://www.google.com/url?q=https://blog.addgene.org/how-to-design-your-grna-for-crispr-genome-editing&sa=D&source=editors&ust=1614110862090000&usg=AOvVaw3yz8RsjSCF9VcUPcqmEpvo)
     - Benchling specific tutorial for designing gRNAs: [https://help.benchling.com/en/articles/670980-design-guide-rnas-grnas](https://www.google.com/url?q=https://help.benchling.com/en/articles/670980-design-guide-rnas-grnas&sa=D&source=editors&ust=1614110862091000&usg=AOvVaw2VweODjUNvqmrZpykOE_yn)
-    - List of Cas editors and their PAM sites: [https://www.synthego.com/guide/how-to-use-crispr/pam-sequence](https://www.synthego.com/guide/how-to-use-crispr/pam-sequence)
+    - List of Cas editors and their PAM sites: https://www.synthego.com/guide/how-to-use-crispr/pam-sequence
 - Base Editors
     - Base editors contain a nicking or dead Cas9 enzyme fused to a deaminase.
         a.) PAM requirement: Base editors contain a nicking or dead Cas9 enzyme fused to a deaminase. For designing your guide RNA for base editing you will therefore have a PAM requirement like you would have for any Cas9 experiment.
@@ -219,7 +219,7 @@ Also answer the following questions:
         For TALENs, you can assume no sequence restrictions -- One of the technology’s previous restrictions was a T starting base, but this has since been overcome. In contrast to the CRISPR/Cas technologies above, your DNA sequence is recognized through interactions between the DNA and the TALEN: each TAL in the array recognizes one base.
         (Note: In order to introduce a double strand break, you will need to design to TALENs targeting the opposing strands.)
         - Short guide: [https://www.addgene.org/talen/guide/](https://www.google.com/url?q=https://www.addgene.org/talen/guide/&sa=D&source=editors&ust=1614110862096000&usg=AOvVaw05Vf2VHca1UyBro_FKhKvW)
-        - One of the available design resources: [https://tale-nt.cac.cornell.edu/node/add/talen](https://tale-nt.cac.cornell.edu/node/add/talen)
+        - One of the available design resources: https://tale-nt.cac.cornell.edu/node/add/talen
         - Directed evolution for overcoming starting base restriction:[https://academic.oup.com/nar/article/41/21/9779/1276340](https://www.google.com/url?q=https://academic.oup.com/nar/article/41/21/9779/1276340&sa=D&source=editors&ust=1614110862097000&usg=AOvVaw0OoFVBTrircqMktS8LmCv9)
 
 ### Additional Resources:

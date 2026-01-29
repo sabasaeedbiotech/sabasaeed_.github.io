@@ -8,6 +8,8 @@ weight: 110
 
 This week lays the foundation for ethics, safety, and governance in biotechnology — and we get hands-on with lab basics.
 
+<!--more--><!--this marks the end of "description" text-->
+
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
 <div class="notices-sidebyside">
@@ -119,7 +121,7 @@ Global students: **htgaa2026-globalTAs@media.mit.edu**
 - [ ] Start editing your Week 1 Homework on your web page (as covered in Recitation) and submit your edit.htgaa.org username on [this Google Form]().
 - [ ] Complete the Principles and Practices Assignment (as shown above)
 
-{{% who-must-do MH="Required" CL="(Skip)" %}}
+{{% who-must-do MH="Required" CL="(Not Applicable)" %}}
 - [ ] Lab Training **(Failure to do so will jeopardize your acceptance into the course)**
   - [ ] Complete Lab Specific Training in Person.
   - [ ] Complete Safety Training in Atlas

@@ -20,8 +20,17 @@
   display: flex;
   gap: 1rem;
 }
+/* Make each notice a flex column so the content can stretch */
 .notices-sidebyside > .box {
   flex: 1 1 0;        /* all notices share the row equally */
+  display: flex;
+  flex-direction: column;
+}
+/* Let the inner content fill the remaining height under the title */
+.notices-sidebyside > .box > .box-content {
+  flex: 1 1 auto;
+  display: flex;           /* optional, but keeps inner content aligned nicely */
+  flex-direction: column;
 }
 /* could stack them 1-wide on narrow screens... need to find right breakpoint
 @media (max-width: 768px) {
