@@ -75,11 +75,8 @@ Global students: **htgaa2026-globalTAs@media.mit.edu**
 4. **Next, score (from 1-3 with, 1 as the best, or n/a) each of your governance actions against your rubric of policy goals. The following is one framework but feel free to make your own:**
 
 <!-- You can copy this markdown table to your _index.md file for this homework and fill it in there. -->
-<!-- Write an answer after "Your context:", and then fill in the table
-     by putting your answers for each option between the |  | markers for
-     each column; DO NOT enter any newlines between the |  | markers! -->
-
-**Your context:**
+<!-- Fill in the table by putting your scoring for each action between the |  | markers for each column;
+     DO NOT enter any newlines between the |  | markers! -->
 
 | Does the option:                                    | Option 1 | Option 2 | Option 3 |
 |-----------------------------------------------------|----------|----------|----------|
