@@ -1,4 +1,5 @@
-# When disableImageMultisizing = true, the build skips image the image processing pipeline, and builds are fast but viewing the web page will be slower.
+# When disableImageMultisizing = true, the build skips image the image processing pipeline, and builds from scratch are fast but viewing the web page
+# will be slower and higher bandwidth.  highly recommended to leave this on since the resource-cached builds we do are as fast as if this were disabled.
 disableImageMultisizing = false
 
 # Don't show "Home" under the search box -- there are already two ways to get home on every page, the page title upper left & "breadcrumbs" top center
