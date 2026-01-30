@@ -1,5 +1,5 @@
 # When disableImageMultisizing = true, the build skips image the image processing pipeline, and builds are fast but viewing the web page will be slower.
-disableImageMultisizing = true
+disableImageMultisizing = false
 
 # Don't show "Home" under the search box -- there are already two ways to get home on every page, the page title upper left & "breadcrumbs" top center
 disableLandingPageButton = true
