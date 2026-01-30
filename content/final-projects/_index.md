@@ -1,6 +1,6 @@
 ---
 title: "Final Projects"
-description: "Two types of Final Projects for the course"
+description: "Two types of Final Projects for the course."
 weight: 50
 ---
 

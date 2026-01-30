@@ -1,0 +1,58 @@
+
+<!------------ COMMENTED OUT ----------------------------------------------------------------------------------------------------
+## Quick Links
+<div style="display:flex; flex-wrap:wrap; gap:0.75rem; align-items:center;">
+  {{% button href="/logistics/" icon="calendar-days" style="primary" %}}Logistics{{% /button %}}
+  {{% button href="/weeks/" icon="layer-group" style="info" %}}Weeks (1–14){{% /button %}}
+  {{% button href="/bootcamp/" icon="rocket" style="orange" %}}Bootcamp (Parts 1–3){{% /button %}}
+  {{% button href="/final-projects/" icon="diagram-project" style="warning" %}}Final Projects{{% /button %}}
+  {{% button href="/students/" icon="users" style="magenta" %}}Students & Global Nodes{{% /button %}}
+</div>
+----------- END COMMENTED OUT -------------------------------------------------------------------------------------------------->
+
+
+
+<!------------ COMMENTED OUT ----------------------------------------------------------------------------------------------------
+## Class snapshot
+
+- {{% icon "calendar-days" green %}} **Lecture**: Tuesdays, 2–5 PM ET — **MIT E15‑341** & Zoom  
+- {{% icon "chalkboard-user" blue %}} **Recitation**: Wednesdays, 5–6 PM ET — **MIT E15‑359** & Zoom  
+- {{% icon "flask" red %}} **Lab**: MIT **68‑083**; see weekly pages for specifics  
+- {{% icon "earth-americas" teal %}} **Global Nodes**: local recitations over Zoom
+
+> Details (Zoom links, exceptions, room notes) live on [[Logistics]](/logistics/).
+----------- END COMMENTED OUT -------------------------------------------------------------------------------------------------->
+
+
+
+<!------------ COMMENTED OUT ----------------------------------------------------------------------------------------------------
+## What you’ll see each week
+
+{{% tabs %}}
+{{% tab title="Lecture" %}}
+Big‑picture concepts, demos, and guest speakers. Slides and recordings are posted after each class.
+{{% /tab %}}
+{{% tab title="Homework" %}}
+Hands‑on assignments and documentation prompts. Clear checklists and notices help you get it done.
+{{% /tab %}}
+{{% tab title="Recitation" %}}
+Interactive review and Q&A. Often includes short live demos or walkthroughs.
+{{% /tab %}}
+{{% tab title="Lab" %}}
+Wet‑lab or automation activities; protocols and inventory links included when relevant.
+{{% /tab %}}
+{{% tab title="Reading & Resources" %}}
+Curated references, tools, and papers to support the week’s topic.
+{{% /tab %}}
+{{% /tabs %}}
+----------- END COMMENTED OUT -------------------------------------------------------------------------------------------------->
+
+
+
+
+## Important Dates - Spring 2026
+<div style="font-size:133%">	<!-- needs blank line after -->
+
+* **EXTENDED** Application Deadline: **January 30**, 2026 at 11:59pm PT
+* Course lectures begin Feb 3, 2026
+</div>
