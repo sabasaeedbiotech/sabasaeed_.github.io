@@ -65,6 +65,7 @@ No prior background is required or assumed.
 
 {{< children type="card" description="true" >}}
 
+<!-- course logistics, final projects, faq, students, TAs, nodes -->
 
 
 <!------------ COMMENTED OUT ----------------------------------------------------------------------------------------------------

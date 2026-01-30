@@ -26,7 +26,7 @@ weight: 10
 {{% /tab %}}
 
 {{% tab title="Labs (MIT)" icon="flask" %}}
-- Days & times vary based on the needs of each week's lab
+- Days & times vary based on the needs of each week's lab (primarily Thurs & Fri)
 - **Room**: 68-083
 - Week-specific sessions and protocols appear on each week's **Lab** page.
 {{% /tab %}}

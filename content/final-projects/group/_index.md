@@ -1,10 +1,16 @@
 ---
 title: "Group Final Project"
-description: "Project brief & stages — 2025 continues from 2024’s effort"
+description: "Background, goals, and project stages"
 weight: 20
 ---
 
 ![bacteriophages](featured-group-phage.png)
+
+
+> [!warning]
+> This content describes the 2025 (and ongoing) Group Final Project;
+> material here may be changed as the 2026 course progresses.
+
 
 ### **Phage Therapy**
 
@@ -16,7 +22,8 @@ This project represents our HTGAA large-scale group research effort, where every
 
 As evidenced in the Patterson story, a significant challenge in phage therapy is the ability of bacteria to rapidly develop resistance to the phages. In Patterson's case, the initial phage cocktail became ineffective after a few days. Consequently, another cocktail was developed and administered. Once again, it became ineffective after a short period. It was not until the third cocktail was introduced that the patient was finally cured. This highlights the need for continual monitoring and adaptation in phage therapy, reflecting the dynamic nature of bacterial resistance.
 
-**You can find a detailed introduction into bacteria, phages and phage therapy in our [HTGAA Bootcamp Part 1](https://www.notion.so/113387c9c1e9810e9209dc4d6ba9ad19?pvs=21)**
+**You can find a detailed introduction into bacteria, phages and phage
+therapy in our [2025 HTGAA Bootcamp Part 1](https://www.notion.so/113387c9c1e9810e9209dc4d6ba9ad19?pvs=21)**
 
 ### **The Group Final Project**
 
@@ -40,7 +47,7 @@ The exact function of the L protein is unknown, however, it is thought to form o
 
 In this project, we want to engineer the lysis protein to increase the ability of MS2 to overcome potential E. coli resistance. We can attempt this by mutating the lysis protein to change its properties. Together, we aim for finding mutations that change the lysis protein one of the following ways: (1) an independence of lysis protein processing from DnaJ or other bacterial chaperones and (2) a faster or more efficient killing of E. coli to reduce the window in which the host can acquire resistance. In the course of this class, we will proceed through the following stages to create and test new MS2 phage mutants:
 
-**Stage 1**: [Engineer novel L protein mutants using protein design tools](https://www.notion.so/113387c9c1e98172a344f8982e43f106?pvs=21)
+**Stage 1**: Engineer novel L protein mutants using protein design tools
 
 **Stage 2**: Synthesize the L protein mutant gene via Twist
 
