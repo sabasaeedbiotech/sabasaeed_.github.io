@@ -115,13 +115,14 @@ As part of your final project, design one or more strategies to ensure that your
 <!-- You can put an X in place of the space in the [ ] below to mark them as checked, e.g. [X] -->
 
 {{% who-must-do MH="Required" CL="(Not Applicable)" %}}
-Lab Training **(Failure to complete this will jeopardize your acceptance into the course)**
+Lab Training **(failure to complete this will jeopardize your acceptance into the course)**
 - [ ] Complete Lab Specific Training in Person.
 - [ ] Complete Safety Training in Atlas
-      - Navigate to [atlas.mit.edu](http://atlas.mit.edu) and on the right-hand side, click “Learning Center”
-      - Head to the Course Catalog and find the following two courses:
-	* General Biosafety for Researchers (EHS00260w)
-	* Managing Hazardous Waste (EHS00501w)
+    * Navigate to [atlas.mit.edu](http://atlas.mit.edu) and on the right-hand side, click “Learning Center”
+    * Head to the Course Catalog and find the following two courses:
+        - General Biosafety for Researchers (EHS00260w)
+        - Managing Hazardous Waste (EHS00501w)
+    {style="margin-left:1.5rem;"}<!-- tweak alignment with checkboxes -->
 
 --------------------------------------------------------------------------------------------------------------------------------
 
