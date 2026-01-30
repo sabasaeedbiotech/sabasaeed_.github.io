@@ -36,10 +36,9 @@ Anyone, anywhere can sign up to take HTGAA as a Global Student, online and free 
 to be considered to join the course — applications will be evaluated on a rolling basis.
 
 <a href="https://docs.google.com/forms/d/e/1FAIpQLSdoBI_sJXZSfHs7k19Xu-XUWnF4I2J0Gmvdhqd01e-Y5Ruorg/viewform"><!-- needs blank line after -->
-
-> [!note]
-> **Application deadline EXTENDED: January 30, 2026 at 11:59pm PT**
-
+{{% notice style="note" %}}
+**Application deadline EXTENDED: January 30, 2026 at 11:59pm PT**
+{{% /notice %}}
 </a>
 
 Enrolled MIT/Harvard students can apply to take the course for credit as MAS.885 in the MIT course catalog; please be sure to
