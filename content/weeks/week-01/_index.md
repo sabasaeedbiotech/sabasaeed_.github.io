@@ -131,11 +131,14 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 {{% who-must-do MH="Required" CL="Required" %}}
 In preparation for Week 2's lecture on “DNA Read, Write, and Edit,” (1) please review slides from Professors Jacobson and Church and (2) please review the associated papers that are referenced in the slides. 
 
-Homework Question from Professor Jacobson:
+###### Homework Question from Professor Jacobson:
+*(To be added after lecture)*
 
-Homework Question from Dr. LeProust:
+###### Homework Question from Dr. LeProust:
+*(To be added after lecture)*
 
-Homework Question from George Church:
+###### Homework Question from George Church:
+*(To be added after lecture)*
 
 --------------------------------------------------------------------------------------------------------------------------------
 
