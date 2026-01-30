@@ -39,6 +39,7 @@ to be considered to join the course — applications will be evaluated on a roll
 
 > [!note]
 > **Application deadline EXTENDED: January 30, 2026 at 11:59pm PT**
+
 </a>
 
 Enrolled MIT/Harvard students can apply to take the course for credit as MAS.885 in the MIT course catalog; please be sure to
