@@ -17,7 +17,7 @@ Anyone, anywhere can sign up to take HTGAA as a Global Student, online and free 
 to be considered to join the course — applications will be evaluated on a rolling basis.
 
 > [!note]
-> [<div style="font-size:120%;padding-bottom:2rem;">**Application deadline EXTENDED: January 30, 2026 at 11:59pm PT**</div>](https://docs.google.com/forms/d/e/1FAIpQLSdoBI_sJXZSfHs7k19Xu-XUWnF4I2J0Gmvdhqd01e-Y5Ruorg/viewform)
+> [<div style="font-size:120%;padding-bottom:2rem;">**Application deadline EXTENDED: February 1, 2026 at 11:59pm PT**</div>](https://docs.google.com/forms/d/e/1FAIpQLSdoBI_sJXZSfHs7k19Xu-XUWnF4I2J0Gmvdhqd01e-Y5Ruorg/viewform)
 
 Enrolled MIT/Harvard students can apply to take the course for credit as MAS.885 in the MIT course catalog; please be sure to
 fill out the above application to be considered.
@@ -34,10 +34,10 @@ No prior background is required or assumed.
 ## Explore the course
 
 {{< cards >}}
-{{% card title="Course Logistics" href="logistics" image="/logistics/featured-htgaa-2026-fluoroprints-htgaa-2026.jpg" %}}
+{{% card title="Course Logistics" href="logistics" image="logistics/featured-htgaa-2026-fluoroprints-htgaa-2026.jpg" %}}
 Class & recitation times, lab room, office hours, TAs and staff.
 {{% /card %}}
-{{% card title="Final Projects" href="final-projects" image="./final-projects/featured-htgaa-2026-fluoroprints-labequip.jpg" %}}
+{{% card title="Final Projects" href="final-projects" image="final-projects/featured-htgaa-2026-fluoroprints-labequip.jpg" %}}
 Two types of Final Projects for the course.
 {{% /card %}}
 {{% card title="Course FAQ" href="https://www.htgaa.org/faq/" image="htgaa-2026-fluoroprints-mit.jpg" %}}
@@ -53,6 +53,12 @@ Our dedicated teaching staff.
 HTGAA-affiliated Global Nodes.
 {{% /card %}}
 {{< /cards >}}
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+## Weeks of HTGAA
+
+{{% childrenof path="/weeks" type="card" description="true" %}}
 
 --------------------------------------------------------------------------------------------------------------------------------
 
