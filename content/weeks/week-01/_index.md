@@ -4,7 +4,7 @@ linkTitle: "Week 1 (Feb 3)"
 weight: 110
 ---
 
-![cover image](mammoth-fall-mountains-featured.png)
+![cover image](mammoth-fall-mountains.png)
 
 This week lays the foundation for ethics, safety, and governance in biotechnology — and we get hands-on with lab basics.
 
@@ -46,7 +46,7 @@ Visit this week's [**Lab page**](lab/) to see Lab details.
 <!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
-## {{% icon list-ol %}} Homework
+## {{% icon list-ol %}} Homework &mdash; DUE BY START OF FEB 10 LECTURE
 
 > [!warning] **About your Documentation**
 > Make sure to document every step of the in-silico and lab experiments. Make sketches, screenshots, notes, drawings - anything that helps you - and others understand the experiment.
@@ -61,7 +61,7 @@ MIT / Harvard students: **htgaa2026-TAs@media.mit.edu**\
 Global students: **htgaa2026-globalTAs@media.mit.edu**
 {{% /notice %}}
 
-### Class Assignment &mdash; DUE AT START OF FEB 10 LECTURE
+### Class Assignment &mdash; DUE BY START OF FEB 10 LECTURE
 
 {{% who-must-do MH="Required" CL="Required" %}}
 
@@ -110,7 +110,7 @@ As part of your final project, design one or more strategies to ensure that your
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-### Assignment (Lab Preparation) &mdash; DUE AT START OF FEB 10 LECTURE
+### Assignment (Lab Preparation) &mdash; DUE BY START OF FEB 10 LECTURE
 
 <!-- You can put an X in place of the space in the [ ] below to mark them as checked, e.g. [X] -->
 
@@ -126,7 +126,7 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-### Assignment (Week 2 Lecture Prep) &mdash; DUE AT START OF FEB 10 LECTURE
+### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
 
 {{% who-must-do MH="Required" CL="Required" %}}
 In preparation for Week 2's lecture on “DNA Read, Write, and Edit,” (1) please review slides from Professors Jacobson and Church and (2) please review the associated papers that are referenced in the slides. 

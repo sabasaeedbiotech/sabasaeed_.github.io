@@ -37,6 +37,15 @@ weight: 10
 {{% /tabs %}}
 
 
+## Course Leadership
+- **Director**: Dr. David Sun Kong — `dkong@mit.edu`
+- **Head TA**: Ronan Donovan — `rcd@mit.edu`
+- **HTGAA Co-Founders**: [Dr. David Sun Kong](https://www.media.mit.edu/people/dkong/overview/),
+  [Prof. George Church]("https://en.wikipedia.org/wiki/George_Church_(geneticist)"),
+  [Prof. Joseph Jacobson](https://en.wikipedia.org/wiki/Joseph_Jacobson)
+
+--------------------------------------------------------------------------------------------------------------------------------
+
 ## Grading
 {{% tabs %}}
 {{% tab title="MIT/Harvard Students" %}}
@@ -56,9 +65,13 @@ Contact your Global Node for grading details.
 {{% /tabs %}}
 
 
-## Course Staff
-- **Head Instructor**: Dr. David S. Kong — `dkong@mit.edu`
-- **Head TA**: Ronan Donovan — `rcd@mit.edu`
+## [Course FAQ](https://www.htgaa.org/faq/)
+
+Looking for more detail about the course?  Check out the [HTGAA Course FAQ](https://www.htgaa.org/faq/).
+
+
+--------------------------------------------------------------------------------------------------------------------------------
+
 
 ### MIT/Harvard Teaching Assistants
 

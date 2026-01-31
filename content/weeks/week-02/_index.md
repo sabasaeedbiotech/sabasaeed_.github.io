@@ -4,7 +4,7 @@ linkTitle: "Week 2 (Feb 10)"
 weight: 120
 ---
 
-![cover image](featured-gel-art-crown.png?width=100vw)
+![cover image](gel-art-crown.png?width=100vw)
 
 This week explores the **read–write–edit** toolkit: sequencing and synthesis workflows, restriction digests and gel electrophoresis, and early genome-editing frameworks.
 
@@ -46,7 +46,7 @@ Visit this week's [**Lab page**](lab/) to see Lab details.
 <!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
-## {{% icon list-ol %}} Homework &mdash; DUE AT START OF FEB 17 LECTURE
+## {{% icon list-ol %}} Homework &mdash; DUE FEB 17 2PM ET
 
 {{% notice style="primary" icon="question" title="Questions?" %}}
 MIT / Harvard students: **htgaa2026-TAs@media.mit.edu**\
@@ -67,9 +67,6 @@ Attend or watch all lecture and recitation videos. Optionally watch bootcamp.
 
 ### Part 1: Benchling & In-silico *Gel Art*
 
-
-<!-- ****************************** THIS LINKS TO A 2024 LAB WRITEUP. SHOULD IT??? ****************************** -->
-
 *See the [Gel Art: Restriction Digests and Gel Electrophoresis](https://docs.google.com/document/d/1KZCbJVSbeFuvQV8LSzH1todDzTwTK_BzFsli0rb53I8/) protocol for details. Overview:*
 
 * Make a free account at [benchling.com](http://benchling.com)
@@ -88,8 +85,6 @@ Attend or watch all lecture and recitation videos. Optionally watch bootcamp.
 
 {{% who-must-do MH="Required" CL="Optional (for those with Lab access)" %}}
 
-
-<!-- ****************************** AGAIN THIS LINKS TO A 2024 LAB WRITEUP. SHOULD IT??? ****************************** -->
 
 Perform the lab experiment you designed in Part 1 and outlined in the [Gel Art: Restriction Digests and Gel Electrophoresis](https://docs.google.com/document/d/1KZCbJVSbeFuvQV8LSzH1todDzTwTK_BzFsli0rb53I8/) protocol.
 

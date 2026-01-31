@@ -1,5 +1,5 @@
 ---
-title: "Lab — Introduction to Pipetting and Dilutions"
+title: "Lab (Week 1) — Introduction to Pipetting and Dilutions"
 linkTitle: "Lab"
 menuPre: '<i class="fa-solid fa-flask"></i>'
 params:
@@ -25,6 +25,8 @@ Students will:
 * **Perform Serial Dilutions:** Learn the stepwise dilution process to achieve specific solution concentrations.
 * **Gain Pipetting Proficiency:** Operate P20, P200, and P1000 pipettes accurately for volume transfers.
 * **Visualize Mixing Outcomes:** Use colors and absorbance measurements to observe concentration gradients.
+
+--------------------------------------------------------------------------------------------------------------------------------
 
 # Pre-Lab
 
@@ -92,6 +94,7 @@ You must watch or be able to understand the following videos:
 * [https://thecrashcourse.com/courses/unit-conversion-significant-figures-crash-course-chemistry-2/](https://thecrashcourse.com/courses/unit-conversion-significant-figures-crash-course-chemistry-2/)
 * [Dilution Problems, Chemistry, Molarity & Concentration Examples, Formula & Equations](https://www.youtube.com/watch?v=FPidlCmymVg)
 
+--------------------------------------------------------------------------------------------------------------------------------
 
 # Protocol
 
