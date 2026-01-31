@@ -32,7 +32,7 @@
 
 
 /* resize images to fit inside card rather than cropping */
-/* to use, put a <div class=".fit-images-in-card"> around the card container (e.g. 'cards' or "children') & has local effect */
+/* to use, put a <div class="fit-images-in-card"> around the card container (e.g. 'cards' or "children') & has local effect */
 /* might need to put "display:flex; align-items:center;" on .fit-images-in-card .card-content + .card-image */
 .fit-images-in-card .card-content + .card-image img {
   max-width: 100%;
