@@ -27,7 +27,7 @@
 }
 /* Stretch the inner inset box to fill the notice -- doesn't seem to be needed...
 .notices-sidebyside > .box > .box-content {
-  flex: 1 1 auto !important;       /* take all remaining height */
+  flex: 1 1 auto !important;       /* take all remaining height *
 }*/
 
 
