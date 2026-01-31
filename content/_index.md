@@ -58,7 +58,9 @@ HTGAA-affiliated Global Nodes.
 
 ## Weeks of HTGAA
 
+<div class=".fit-images-in-card">
 {{% childrenof path="/weeks" type="card" description="true" %}}
+</div>
 
 --------------------------------------------------------------------------------------------------------------------------------
 
