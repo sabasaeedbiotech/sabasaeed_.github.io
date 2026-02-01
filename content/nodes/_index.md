@@ -5,21 +5,12 @@ weight: 600
 ---
 
 
-<style>
-  .image-switcher-wrapper table tr td { /* for the initial image montage */
-    border:0;
-    padding:0;
-    background:none;
-  }
-</style>
-
-
 <!-- this is the page area where the switcher images get displayed -->
 <div id="image-switcher-wrapper" style="margin: 1.5rem 0; text-align: center;">
   <!-- for the initial state make a montage of all, and all are clickable! -->
   <table style="border:0 !important;">
     <tr>
-      <td><a href="#mitharvard"><img src="bioclub-slide.webp"></a></td>
+      <td><a href="#bioclub"><img src="bioclub-slide.webp"></a></td>
       <td><a href="#biopunk"><img src="biopunk-slide.webp"></a></td>
       <td><a href="#bugss"><img src="bugss-slide.webp"></a></td>
       <td><a href="#chitownbio"><img src="chitownbio-slide.webp"></a></td>
@@ -68,6 +59,14 @@ weight: 600
 
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
+
+<style>
+  #image-switcher-wrapper table tr td { /* for the initial image montage */
+    border:0;
+    padding:0;
+    background:none;
+  }
+</style>
 
 
 <script>
