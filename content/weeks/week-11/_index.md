@@ -2,6 +2,9 @@
 title: "Week 11 — Bioproduction & Cloud Labs"
 linkTitle: "Week 11 (Apr 14)"
 weight: 210
+description: |
+  **Bioproduction & Cloud Labs** (Reshma Shetty)\
+  **Lab:** Cloud Lab
 ---
 
 ![cover image]()

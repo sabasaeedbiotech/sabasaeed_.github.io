@@ -2,6 +2,9 @@
 title: "Week 7 — Genetic Circuits Part II: Neuromorphic Circuits"
 linkTitle: "Week 7 (Mar 17)"
 weight: 170
+description: |
+  **Genetic Circuits Part II: Neuromorphic Circuits** (Ron Weiss, Evan Holbrook)\
+  **Lab:** Neuromorphic Circuits
 ---
 
 ![cover image]()

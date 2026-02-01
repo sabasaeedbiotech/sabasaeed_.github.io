@@ -2,6 +2,9 @@
 title: "Week 2 — DNA Read, Write, & Edit"
 linkTitle: "Week 2 (Feb 10)"
 weight: 120
+description: |
+  **DNA Read, Write, & Edit** (George Church, Joe Jacobson, Emily Leproust)\
+  **Lab:** DNA Gel Art
 ---
 
 ![cover image](gel-art-crown.png?width=100vw)

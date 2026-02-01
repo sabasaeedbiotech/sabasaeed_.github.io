@@ -2,6 +2,9 @@
 title: "Week 12 — Building Genomes"
 linkTitle: "Week 12 (Apr 21)"
 weight: 220
+description: |
+  **Building Genomes** (George Church, John Glass, Jef Boeke)\
+  **Lab:** Bioproduction
 ---
 
 ![cover image]()

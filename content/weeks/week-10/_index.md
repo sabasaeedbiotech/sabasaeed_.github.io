@@ -2,6 +2,9 @@
 title: "Week 10 — Advanced Imaging & Measurement Technology"
 linkTitle: "Week 10 (Apr 7)"
 weight: 200
+description: |
+  **Advanced Imaging & Measurement Tech** (Evan Daugharthy & Waters Corp.)\
+  **Lab:** Mass Spectrometry
 ---
 
 ![cover image]()

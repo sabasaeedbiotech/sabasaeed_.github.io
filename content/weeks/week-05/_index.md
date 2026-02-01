@@ -2,6 +2,9 @@
 title: "Week 5 — Protein Design Part II"
 linkTitle: "Week 5 (Mar 3)"
 weight: 150
+description: |
+  **Protein Design Part II** (Pranam Chatterjee, Gabriele Corso)\
+  **Lab:** Protein Design II
 ---
 
 ![cover image]()

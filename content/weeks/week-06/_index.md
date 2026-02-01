@@ -2,6 +2,9 @@
 title: "Week 6 — Genetic Circuits Part I: Assembly Technologies"
 linkTitle: "Week 6 (Mar 10)"
 weight: 160
+description: |
+  **Genetic Circuits Part I: Assembly Technologies** (Chris Mason)\
+  **Lab:** Gibson Assembly
 ---
 
 ![cover image]()

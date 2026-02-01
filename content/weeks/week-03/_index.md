@@ -2,6 +2,9 @@
 title: "Week 3 — Lab Automation"
 linkTitle: "Week 3 (Feb 17)"
 weight: 130
+description: |
+  ***No Lecture this week!***\
+  **Lab:** Opentrons Art
 ---
 
 ![cover image]()

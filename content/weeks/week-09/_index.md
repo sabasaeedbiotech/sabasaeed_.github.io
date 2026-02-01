@@ -2,6 +2,9 @@
 title: "Week 9 — Cell-Free Systems"
 linkTitle: "Week 9 (Mar 31)"
 weight: 190
+description: |
+  **Cell-Free Systems** (Kate Adamala, Peter Nguyen, Ally Huang)\
+  **Lab:** Cell-Free Systems
 ---
 
 ![cover image]()

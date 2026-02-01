@@ -2,6 +2,9 @@
 title: "Week 4 — Protein Design Part I"
 linkTitle: "Week 4 (Feb 24)"
 weight: 140
+description: |
+  **Protein Design Part I** (Thras Karydis, Alex Rives)\
+  **Lab:** Protein Design I
 ---
 
 ![cover image]()

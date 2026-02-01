@@ -2,6 +2,9 @@
 title: "Week 14 — Bio Design & Bio Fabrication"
 linkTitle: "Week 14 (May 5)"
 weight: 240
+description: |
+  **Bio Design & Bio Fabrication** (Suzanne Lee, Christina Agapakis)\
+  **Lab:** (Final Project work)
 ---
 
 ![cover image]()

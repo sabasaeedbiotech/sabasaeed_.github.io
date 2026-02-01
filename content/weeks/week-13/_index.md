@@ -2,6 +2,9 @@
 title: "Week 13 — Biodesign & Engineered Living Materials"
 linkTitle: "Week 13 (Apr 28)"
 weight: 230
+description: |
+  **Biodesign & Engineered Living Materials; Frugal Science** (Manu Prakash, David Kong)\
+  **Lab:** (Final Project work)
 ---
 
 ![cover image]()
