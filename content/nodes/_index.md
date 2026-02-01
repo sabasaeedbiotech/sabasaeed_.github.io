@@ -63,12 +63,12 @@ weight: 600
     background:none;
   }
   .global-node-table a[id] {
-    scroll-margin-top: 50vh; /* when scrolling back to table try to put target line in center of screen (not under header row) */
+    scroll-margin-top: 33vh; /* when scrolling back to table put target line 1/3 way down the screen (not under header row) */
   }
   .flex-block-wrapper { /* this table is big, so ignore relearn's usual sizing & use all available width (after left navbar) */
     margin:0;
-    width:100%;
-    max-width:100%;
+    width:100% !important;
+    max-width:100% !important;
   }
 </style>
 
