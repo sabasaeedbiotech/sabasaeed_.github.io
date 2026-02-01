@@ -4,6 +4,9 @@ description: "HTGAA-affiliated Global Nodes."
 weight: 600
 ---
 
+<!-- info from https://docs.google.com/spreadsheets/d/e/2PACX-1vSi6-EBI6oVwAAsamtniIwANq7miTYJFqUgR7rtfVvz28TxXK6pfc8bgSbIzy-bzUkNdUDpXikfRhmK/pubhtml -->
+<!-- uvx csv2md in.csv > out.md -->
+
 
 <!-- can have a node-caption="" attribute in the <a class="img-select"... to give text to appear under the image -->
 
@@ -27,11 +30,11 @@ weight: 600
 
 
 
-<!-- this is where the images get displayed -->
+<!-- this is the page area where the switcher images get displayed -->
 <div id="image-switcher-wrapper" style="margin: 1.5rem 0; text-align: center;">
   <img
     id="image-switcher-imagearea"
-    src="nodes-intro-slide.png" alt="node intro slide"
+    src="images/1pixel-transparent.png" alt="node intro slide"
     style="max-width: 100%; height: auto; border: 1px solid #ccc; padding: 4px; box-sizing: border-box;"
   />
   <div id="image-switcher-caption"
