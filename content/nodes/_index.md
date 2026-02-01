@@ -101,8 +101,9 @@ weight: 600
           label +
         '</div>';
 
-      // on click scroll to image
+      // on click scroll to image & rewrite url (so if you look at the same one twice, a second click on the image still works)
       wrapper.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      history.replaceState(null, '', location.pathname + location.search + '#image-switcher-wrapper');
     });
   }
 })();
