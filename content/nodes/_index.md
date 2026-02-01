@@ -10,25 +10,25 @@ weight: 600
   <!-- for the initial state make a montage of all, and all are clickable! -->
   <table style="border:0 !important;">
     <tr>
-      <td><a href="#bioclub-slide.webp"><img src="bioclub-slide.webp-slide.webp"></a></td>
-      <td><a href="#biopunk-slide.webp"><img src="biopunk-slide.webp-slide.webp"></a></td>
-      <td><a href="#bugss-slide.webp"><img src="bugss-slide.webp-slide.webp"></a></td>
-      <td><a href="#chitownbio-slide.webp"><img src="chitownbio-slide.webp-slide.webp"></a></td>
+      <td><a href="#bioclub"><img src="bioclub-slide.webp"></a></td>
+      <td><a href="#biopunk"><img src="biopunk-slide.webp"></a></td>
+      <td><a href="#bugss"><img src="bugss-slide.webp"></a></td>
+      <td><a href="#chitownbio"><img src="chitownbio-slide.webp"></a></td>
     </tr><tr>
-      <td><a href="#designercells-slide.webp"><img src="designercells-slide.webp-slide.webp"></a></td>
-      <td><a href="#genspace-slide.webp"><img src="genspace-slide.webp-slide.webp"></a></td>
-      <td><a href="#hartnell-slide.webp"><img src="hartnell-slide.webp-slide.webp"></a></td>
-      <td><a href="#lifefabs-slide.webp"><img src="lifefabs-slide.webp-slide.webp"></a></td>
+      <td><a href="#designercells"><img src="designercells-slide.webp"></a></td>
+      <td><a href="#genspace"><img src="genspace-slide.webp"></a></td>
+      <td><a href="#hartnell"><img src="hartnell-slide.webp"></a></td>
+      <td><a href="#lifefabs"><img src="lifefabs-slide.webp"></a></td>
     </tr><tr>
-      <td><a href="#ottawabiosci-slide.webp"><img src="ottawabiosci-slide.webp-slide.webp"></a></td>
-      <td><a href="#synbiogen-slide.webp"><img src="synbiogen-slide.webp-slide.webp"></a></td>
-      <td><a href="#vicmake-slide.webp"><img src="vicmake-slide.webp-slide.webp"></a></td>
-      <td><a href="#williammary-slide.webp"><img src="williammary-slide.webp-slide.webp"></a></td>
+      <td><a href="#ottawabiosci"><img src="ottawabiosci-slide.webp"></a></td>
+      <td><a href="#synbiogen"><img src="synbiogen-slide.webp"></a></td>
+      <td><a href="#vicmake"><img src="vicmake-slide.webp"></a></td>
+      <td><a href="#williammary"><img src="williammary-slide.webp"></a></td>
     </tr>
   </table>
   <div id="image-switcher-caption"
        style="margin-top: 0.5rem; font-size: 0.9rem; color: #666;">
-    Click to see more details
+    Click images to see more details
   </div>
 </div>
 
@@ -50,7 +50,7 @@ weight: 600
 | <a href="#" class="img-select" id="duke">Duke University (NC, USA)</a>| | | | | | | | | |
 | <a href="#" class="img-select" id="genspace">Genspace (NYC, USA)</a>| YES | No | YES | Homework Reviews: Fr 6-7pm ET | YES | | | In-person labs: Tu 6-9pm ET | |
 | <a href="#" class="img-select" id="hartnell">Hartnell College (CA, USA)</a>| | YES | | Homework Reviews: Th 15:00-17:00 PT | YES | | | In-person labs: Th 13:00-15:00 PT | |
-| <a href="#" class="img-select" id="iowa.webp">Iowa State (IA, USA)</a>| | | | | | | | | |
+| <a href="#" class="img-select" id="iowa">Iowa State (IA, USA)</a>| | | | | | | | | |
 | <a href="#" class="img-select" id="lifefabs">LifeFabs Institute (London)</a>| YES | | YES | Global Recitations: Th 9:00-10:00 & Th 21:00-22:00 BST (GMT+1) | YES | YES | | | |
 | <a href="#" class="img-select" id="ottawabiosci">Ottawa Bio Science (Canada)</a>| YES | | YES | Global Recitations: Th 2-3pm ET<br>Office Hours: We 2:00-3:30pm ET | YES | | | In-person labs: On demand, Fi 5pm ET | |
 | <a href="#" class="img-select" id="synbiogen">SynBioGenetics (Ecuador)</a>| YES | YES | YES | Global Recitations: Sa 08:00-09:00 ECT<br>Office Hours: We 15:00-16:00 ECT | YES | | | In-person labs: Thursdays 2-5pm ET | |
