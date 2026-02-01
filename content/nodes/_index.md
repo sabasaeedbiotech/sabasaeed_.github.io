@@ -35,9 +35,6 @@ weight: 600
 <!-- info from https://docs.google.com/spreadsheets/d/e/2PACX-1vSi6-EBI6oVwAAsamtniIwANq7miTYJFqUgR7rtfVvz28TxXK6pfc8bgSbIzy-bzUkNdUDpXikfRhmK/pubhtml -->
 <!-- uvx csv2md in.csv > out.md -->
 
-
-<!-- can have a node-caption="" attribute in the <a class="img-select"... to give text to appear under the image -->
-
 | | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global Recitation days & times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | Lab days & times | Open lab space available? |
 | --- | :---: | :---: | :---: | --- | :---: | :---: | :---: | --- | :---: |
 | <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations: We 5-6pm ET<br>Office Hours: on request | YES | YES | No | typically Th & Fr | No |
@@ -55,7 +52,7 @@ weight: 600
 | <a href="#" class="img-select" id="synbiogen">SynBioGenetics (Ecuador)</a>| YES | YES | YES | Global Recitations: Sa 08:00-09:00 ECT<br>Office Hours: We 15:00-16:00 ECT | YES | | | In-person labs: Thursdays 2-5pm ET | |
 | <a href="#" class="img-select" id="vicmake">Victoria Makerspace (Canada)</a>| YES | | | Homework Reviews: Mo 6pm PT<br>Global Recitations: We 6pm PT | YES | YES | | In-person labs: Sa 10:00-13:00 ECT | |
 | <a href="#" class="img-select" id="williammary">William & Mary (VA, USA)</a>| | | | Global Recitations: Mo 4-6pm ET<br>Office Hours: Tu 1-2pm & Fr 2-3pm ET | YES | | | Open lab hours: TBA | |
-
+{.global-node-table style="line-height:normal;"}
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
 
@@ -64,6 +61,14 @@ weight: 600
     border:0;
     padding:0;
     background:none;
+  }
+  .global-node-table a[id] {
+    scroll-margin-top: 50vh; /* when scrolling back to table try to put target line in center of screen (not under header row) */
+  }
+  .flex-block-wrapper { /* this table is big, so ignore relearn's usual sizing & use all available width (after left navbar) */
+    margin:0;
+    width:100%;
+    max-width:100%;
   }
 </style>
 
