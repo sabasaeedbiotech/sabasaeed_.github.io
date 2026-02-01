@@ -27,7 +27,7 @@ weight: 600
 
 |                      | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global Recitation days & times                                          | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | Lab days & times                     | Open lab space available? |
 | -------------------- | -------------------------------- | ----------------------------- | -------------------------- | ----------------------------------------------------------------------- | --------------------- | ------------------ | ------------------- | ------------------------------------ | ------------------------- |
-| <a href="#image-switcher-wrapper" class="img-select" node-image="../htgaa-2026spring-banner.webp">MIT / Harvard</a>| No                               | YES                           | YES                        | Class Recitations: We 5-6pm ET<br>Office Hours: on request                 | YES                   | YES                | No                  | typically Th & Fr                    | No                        |
+| <a href="#image-switcher-wrapper" class="img-select" node-image="htgaa-2026spring-banner.webp">MIT / Harvard</a>| No                               | YES                           | YES                        | Class Recitations: We 5-6pm ET<br>Office Hours: on request                 | YES                   | YES                | No                  | typically Th & Fr                    | No                        |
 | <a href="#image-switcher-wrapper" class="img-select" node-image="bugss-slide.webp">BUGSS (Baltimore)</a>|                                  |                               |                            | Homework Reviews: Th 6-8pm ET                                           | YES                   |                    |                     | In-person labs: Su 1-5pm ET          |                           |
 | <a href="#image-switcher-wrapper" class="img-select" node-image="bioclub-slide.webp">BioClub Tokyo</a>| YES                              |                               | YES                        | Class Reviews: Th 21:00 JST<br>Homework Reviews: Mo 21:00 JST              |                       |                    |                     | In-person labs: TBD                  | YES                       |
 | <a href="#image-switcher-wrapper" class="img-select" node-image="biopunk-slide.webp">Biopunk Labs</a>| YES                              |                               |                            | Global Recitations: Mo, We, Th 18:00-21:00 PT                           | YES                   | YES                |                     | Open Lab Days: Su 16:00-18:00 PT     | YES                       |
@@ -57,7 +57,7 @@ weight: 600
   var links = document.querySelectorAll('a.img-select');
   for (var i = 0; i < links.length; i++) {
     links[i].addEventListener('click', function(e) {
-      e.preventDefault();
+      //e.preventDefault();	// this prevents clicking from moving on screen
 
       var newSrc = this.getAttribute('node-image');
       if (newSrc) {
