@@ -47,7 +47,7 @@ weight: 600
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
 
-![](./1pixel-transparent.png) <!-- have to include image as markdown for hugo to process it -->
+![](onepixel-transparent.png) <!-- have to include image as markdown for hugo to process it -->
 
 <script>
 (function() {
