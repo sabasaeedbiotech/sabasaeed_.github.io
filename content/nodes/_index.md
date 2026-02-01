@@ -35,7 +35,7 @@ weight: 600
 <!-- info from https://docs.google.com/spreadsheets/d/e/2PACX-1vSi6-EBI6oVwAAsamtniIwANq7miTYJFqUgR7rtfVvz28TxXK6pfc8bgSbIzy-bzUkNdUDpXikfRhmK/pubhtml -->
 <!-- uvx csv2md in.csv > out.md -->
 
-| | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global&nbsp;Recitation&nbsp;days &&nbsp;times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | <span style="white-space:nowrap; padding:0 3rem;">Lab days & times</span> | Open lab space available? | Website |
+| | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global&nbsp;Recitation&nbsp;days &&nbsp;times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | <span style="white-space:nowrap; padding:0 2rem;">Lab days & times</span> | Open lab space available? | Website |
 | --- | :---: | :---: | :---: | --- | :---: | :---: | :---: | --- | :---: | :---: |
 | <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations:<br>&emsp; We 5-6pm ET<br>Office Hours:<br>&emsp; on request | YES | YES | No | typically Th & Fr | No | |
 | <a href="#" class="img-select" id="bioclub">BioClub Tokyo</a>| YES | | YES | Class Reviews:<br>&emsp; Th 21:00 JST<br>Homework Reviews:<br>&emsp; Mo 21:00 JST | | | | In-person labs: TBD | YES | <a href="https://htgaa.bioclub.tokyo/">{{%icon external-link-alt%}}</a> |
@@ -51,7 +51,7 @@ weight: 600
 | <a href="#" class="img-select" id="ottawabiosci">Ottawa Bio Science (Canada)</a>| YES | | YES | Global Recitations:<br>&emsp; Th 2-3pm ET<br>Office Hours:<br>&emsp; We 2:00-3:30pm ET | YES | | | In-person labs:<br>&emsp; On demand, Fr 5pm ET | | <a href="https://specyal.com/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="synbiogen">SynBioGenetics (Ecuador)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Sa 08:00-09:00 ECT<br>Office Hours:<br>&emsp; We 15:00-16:00 ECT | YES | | | In-person labs:<br>&emsp; Thursdays 2-5pm ET | | |
 | <a href="#" class="img-select" id="vicmake">Victoria Makerspace (Canada)</a>| YES | | | Homework Reviews:<br>&emsp; Mo 6pm PT<br>Global Recitations:<br>&emsp; We 6pm PT | YES | YES | | In-person labs:<br>&emsp; Sa 10:00-13:00 ECT | | <a href="https://makerspace.ca/">{{%icon external-link-alt%}}</a> |
-| <a href="#" class="img-select" id="williammary">William & Mary (VA, USA)</a>| | | | Global Recitations:<br>&emsp; Mo 4-6pm ET<br>Office Hours:<br>&emsp; Tu 1-2pm & Fr 2-3pm ET | YES | | | Open lab hours: TBA | | <a href="https://sites.google.com/view/sahalab/home">{{%icon external-link-alt%}}</a> |
+| <a href="#" class="img-select" id="williammary">William & Mary (VA, USA)</a>| | | | Global Recitations:<br>&emsp; Mo 4-6pm ET<br>Office Hours:<br>&emsp; Tu 1-2pm ET &<br>&emsp; Fr 2-3pm ET | YES | | | Open lab hours: TBA | | <a href="https://sites.google.com/view/sahalab/home">{{%icon external-link-alt%}}</a> |
 {.global-node-table style="line-height:normal;"}
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
