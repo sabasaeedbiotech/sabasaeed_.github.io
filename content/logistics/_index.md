@@ -15,7 +15,7 @@ weight: 10
 {{% /tab %}}
 
 {{% tab title="Recitations" icon="person-chalkboard" %}}
-- **Wednesdays, 5–6 PM ET**
+- **Wednesdays, 5–7 PM ET**
 - **Room**: **MIT E15-359** & Zoom
 - **Slides/recordings**: linked from each [week](/weeks/) page after recitation
 {{% /tab %}}
@@ -26,7 +26,7 @@ weight: 10
 {{% /tab %}}
 
 {{% tab title="Labs (MIT)" icon="flask" %}}
-- Days & times vary based on the needs of each week's lab (primarily Thurs & Fri)
+- **Thursdays and Fridays, 2-5 PM ET**
 - **Room**: 68-083
 - Week-specific sessions and protocols appear on each week's **Lab** page.
 {{% /tab %}}
