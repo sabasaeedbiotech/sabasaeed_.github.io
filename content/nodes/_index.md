@@ -5,13 +5,7 @@ weight: 600
 ---
 
 
-<!-- can have a node-caption="" attribute to define text to appear under the image -->
-
-| number | Node |
-|------|-------------|
-| 1 | <a href="#" class="img-select" node-image="node1.png">Node 1</a> |
-| 2 | <a href="#" class="img-select" node-image="node2.png">Node 2</a>   |
-| 3 | <a href="#" class="img-select" node-image="node3.png">Node 3</a>      |
+<!-- can have a node-caption="" attribute in the <a class="img-select"... to give text to appear under the image -->
 
 |                      | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global Recitation days & times                                          | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | Lab days & times                     | Open lab space available? |
 | -------------------- | -------------------------------- | ----------------------------- | -------------------------- | ----------------------------------------------------------------------- | --------------------- | ------------------ | ------------------- | ------------------------------------ | ------------------------- |
