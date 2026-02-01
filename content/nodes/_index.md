@@ -9,7 +9,7 @@ weight: 600
 <div id="image-switcher-wrapper" style="margin: 1.5rem 0; text-align: center;">
   <img
     id="image-switcher-imagearea"
-    src="1pixel-transparent.webp" alt="node intro slide"
+    src="12nodes-slide.webp" alt="node intro slide"
     style="max-width: 100%; height: auto; border: 1px solid #ccc; padding: 4px; box-sizing: border-box;"
   />
   <div id="image-switcher-caption"
