@@ -2,6 +2,7 @@
 title: "Week 1 — Principles & Practices"
 linkTitle: "Week 1 (Feb 3)"
 weight: 110
+description: "**Principles & Practices** (David Kong, George Church, Joe Jacobson, Megan Palmer)<br>**Lab: Pipetting**"
 ---
 
 ![cover image](mammoth-fall-mountains.png)
