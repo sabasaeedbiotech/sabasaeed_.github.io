@@ -9,7 +9,7 @@ weight: 600
 <div id="image-switcher-wrapper" style="margin: 1.5rem 0; text-align: center;">
   <img
     id="image-switcher-imagearea"
-    src="1pixel-transparent.png" alt="node intro slide"
+    src="onepixel-transparent.png" alt="node intro slide"
     style="max-width: 100%; height: auto; border: 1px solid #ccc; padding: 4px; box-sizing: border-box;"
   />
   <div id="image-switcher-caption"
@@ -46,8 +46,6 @@ weight: 600
 
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
-
-![](onepixel-transparent.png) <!-- have to include image as markdown for hugo to process it -->
 
 <script>
 (function() {
