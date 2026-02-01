@@ -35,7 +35,7 @@ weight: 600
 <!-- info from https://docs.google.com/spreadsheets/d/e/2PACX-1vSi6-EBI6oVwAAsamtniIwANq7miTYJFqUgR7rtfVvz28TxXK6pfc8bgSbIzy-bzUkNdUDpXikfRhmK/pubhtml -->
 <!-- uvx csv2md in.csv > out.md -->
 
-| | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global Recitation days & times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | Lab days & times | Open lab space available? |
+| | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global&nbsp;Recitation&nbsp;days&nbsp;&&nbsp;times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | &nbsp;Lab&nbsp;days&nbsp;&&nbsp;times&nbsp; | Open lab space available? |
 | --- | :---: | :---: | :---: | --- | :---: | :---: | :---: | --- | :---: |
 | <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations: We 5-6pm ET<br>Office Hours: on request | YES | YES | No | typically Th & Fr | No |
 | <a href="#" class="img-select" id="bugss">BUGSS (Baltimore)</a>| | | | Homework Reviews: Th 6-8pm ET | YES | | | In-person labs: Su 1-5pm ET | |
@@ -65,7 +65,7 @@ weight: 600
   .global-node-table a[id] {
     scroll-margin-top: 33vh; /* when scrolling back to table put target line 1/3 way down the screen (not under header row) */
   }
-  .flex-block-wrapper { /* this table is big, so ignore relearn's usual sizing & use all available width (after left navbar) */
+  .flex-block-wrapper { /* this table is big, so force use of all available width (after left navbar) */
     margin:0;
     width:100% !important;
     max-width:100% !important;
@@ -103,6 +103,7 @@ weight: 600
         '</a>' +
         '<div style="margin-top:0.5rem;font-size:0.9rem;color:#666;">' +
           label +
+	  ' | {{% button href="." %}}Show all nodes{{% /button %}}' +
         '</div>';
 
       // on click scroll to image & rewrite url (so if you look at the same one twice, a second click on the image still works)
