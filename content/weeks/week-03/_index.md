@@ -7,8 +7,6 @@ description: |
   **Lab: Opentrons Art**
 ---
 
-![cover image]()
-
 This week we get hands-on (or at least code-on) with pipetting robots.
 
 <!--more--><!--this marks the end of "description" text-->
@@ -19,6 +17,8 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 {{% notice style="blue" title="Lecture (Tues, Feb 17)" %}}
 
 ***NO LECTURE THIS WEEK!***
+
+<br>
 
 {{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Feb 18)" %}}

@@ -4,10 +4,8 @@ linkTitle: "Week 4 (Feb 24)"
 weight: 140
 description: |
   **Protein Design Part I** (Thras Karydis, Alex Rives)\
-  **Lab:** Protein Design I
+  **Lab: Protein Design I**
 ---
-
-![cover image]()
 
 This week focuses on how sequence, structure, and energetics can be modeled and manipulated to create or optimize proteins with specified functions.
 
@@ -15,21 +13,27 @@ This week focuses on how sequence, structure, and energetics can be modeled and 
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
-<div class="notices-sidebyside">
+<div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 24)" %}}
 
-The Lecture recording will be posted here when Zoom releases it.
+**Protein Design Part I**\
+Thras Karydis, Alex Rives
+
+(The recording will be posted here when available)
+
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Feb 25)" %}}
 
-Protein folding
+**Protein folding**\
+Allan Costa
 
-The Recitation recording and recitation slides will be posted here when Zoom releases it.
+(The recording and slides will be posted here when available)
+
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
  !--
@@ -37,10 +41,10 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-Visit this week's [**Lab page**](lab/) to see Lab details.
+[**Lab: Protein Design I**](lab/)
 
 <br>
 

@@ -3,7 +3,7 @@ title: "Week 1 — Principles & Practices"
 linkTitle: "Week 1 (Feb 3)"
 weight: 110
 description: |
-  **Principles & Practices** (David Kong, George Church, Joe Jacobson, Megan Palmer)\
+  **Principles & Practices** (David Kong, George Church, Joe Jacobson)\
   **Lab: Pipetting**
 ---
 
@@ -19,7 +19,7 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 {{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
 **Principles & Practices**\
-David Kong, George Church, Joe Jacobson, Megan Palmer
+David Kong, George Church, Joe Jacobson
 
 (The recording will be posted here when available)
 
