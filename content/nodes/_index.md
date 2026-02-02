@@ -21,7 +21,7 @@ weight: 600
       <td><a href="#lifefabs"><img src="lifefabs-slide.webp"></a></td>
     </tr><tr>
       <td><a href="#ottawabiosci"><img src="ottawabiosci-slide.webp"></a></td>
-      <td><a href="#synbiogen"><img src="synbiogen-slide.webp"></a></td>
+      <td><a href="#synbiousfq"><img src="synbiousfq-slide.webp"></a></td>
       <td><a href="#vicmake"><img src="vicmake-slide.webp"></a></td>
       <td><a href="#williammary"><img src="williammary-slide.webp"></a></td>
     </tr>
@@ -40,17 +40,17 @@ weight: 600
 | <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations:<br>&emsp; We 5-6pm ET<br>Office Hours:<br>&emsp; on request | YES | YES | No | typically Th & Fr | No | |
 | <a href="#" class="img-select" id="bioclub">BioClub Tokyo</a>| YES | | YES | Class Reviews:<br>&emsp; Th 21:00 JST<br>Homework Reviews:<br>&emsp; Mo 21:00 JST | | | | In-person labs: TBD | YES | <a href="https://htgaa.bioclub.tokyo/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="biopunk">Biopunk Labs (San Francisco, USA)</a>| YES | | | Global Recitations:<br>&emsp; M, W, T 6-9pm PT | YES | YES | | Open Lab Days:<br>&emsp; Su 16:00-18:00 PT | YES | <a href="https://biopunklab.com/">{{%icon external-link-alt%}}</a> |
-| <a href="#" class="img-select" id="bugss">BUGSS (Baltimore)</a>| | | | Homework Reviews:<br>&emsp; Th 6-8pm ET | YES | | | In-person labs:<br>&emsp; Su 1-5pm ET | | <a href="https://bugssonline.org/">{{%icon external-link-alt%}}</a> |
+| <a href="#" class="img-select" id="bugss">BUGSS (Baltimore, USA)</a>| YES | YES | YES | Homework Reviews:<br>&emsp; Th 6-8pm ET | YES | No | YES | In-person labs:<br>&emsp; Su 1-5pm ET | YES | <a href="https://bugssonline.org/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="chitownbio">ChiTownBio (Chicago, USA)</a>| | YES | YES | Global Recitations<br>& Office Hours:<br>&emsp; Sa 3-7pm CT | | | | | | <a href="https://chitownbio.org/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="designercells">Designer Cells Lab (Korea)</a>| | | YES | Global Recitations:<br>&emsp; Fr 4-5:30 KST | YES | YES | | In-person labs:<br>&emsp; Mo & Tu 5pm KST | | <a href="https://designercells.yonsei.ac.kr/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="duke">Duke University (NC, USA)</a>| | | | | | | | | | |
 | <a href="#" class="img-select" id="genspace">Genspace (NYC, USA)</a>| YES | No | YES | Homework Reviews:<br>&emsp; Fr 6-7pm ET | YES | | | In-person labs:<br>&emsp; Tu 6-9pm ET | | <a href="https://www.genspace.org/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="hartnell">Hartnell College (CA, USA)</a>| | YES | | Homework Reviews:<br>&emsp; Th 15:00-17:00 PT | YES | | | In-person labs:<br>&emsp; Th 13:00-15:00 PT | | |
-| <a href="#" class="img-select" id="iowa">Iowa State (IA, USA)</a>| | | | | | | | | | <a href="https://jarboe.cbe.iastate.edu/">{{%icon external-link-alt%}}</a> |
-| <a href="#" class="img-select" id="lifefabs">LifeFabs Institute (London)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Th 9:00-10:00 UK &<br>&emsp; Th 21:00-22:00 UK | YES | YES | YES | In-person labs:<br>&emsp; Th 18:30-20:30 UK<br>&emsp; More as needed | YES | <a href="https://lifefabs.bio/">{{%icon external-link-alt%}}</a> |
+| <a href="#" class="img-select" id="iowa">Iowa State (IA, USA)</a>| No | No | No | | No | No | No | | No | <a href="https://jarboe.cbe.iastate.edu/">{{%icon external-link-alt%}}</a> |
+| <a href="#" class="img-select" id="lifefabs">Lifefabs Institute (London)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Th 9:00-10:00 UK &<br>&emsp; Th 21:00-22:00 UK | YES | YES | YES | In-person labs:<br>&emsp; Th 18:30-20:30 UK<br>&emsp; More as needed | YES | <a href="https://lifefabs.bio/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="ottawabiosci">Ottawa Bio Science (Canada)</a>| YES | | YES | Global Recitations:<br>&emsp; Th 2-3pm ET<br>Office Hours:<br>&emsp; We 2:00-3:30pm ET | YES | | | In-person labs:<br>&emsp; On demand, Fr 5pm ET | | <a href="https://specyal.com/">{{%icon external-link-alt%}}</a> |
-| <a href="#" class="img-select" id="synbiogen">SynBioGenetics (Ecuador)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Sa 08:00-09:00 ECT<br>Office Hours:<br>&emsp; We 15:00-16:00 ECT | YES | | | In-person labs:<br>&emsp; Thursdays 2-5pm ET | YES | |
-| <a href="#" class="img-select" id="vicmake">Victoria Makerspace (Canada)</a>| YES | | | Homework Reviews:<br>&emsp; Mo 6pm PT<br>Global Recitations:<br>&emsp; We 6pm PT | YES | YES | | In-person labs:<br>&emsp; Sa 10:00-13:00 ECT | | <a href="https://makerspace.ca/">{{%icon external-link-alt%}}</a> |
+| <a href="#" class="img-select" id="synbiousfq">SynBio USFQ (Ecuador)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Sa 08:00-09:00 ECT<br>Office Hours:<br>&emsp; We 15:00-16:00 ECT | YES | YES | YES | In-person labs:<br>&emsp; Sa 10:00-13:00 ECT | No | |
+| <a href="#" class="img-select" id="vicmake">Victoria Makerspace (Canada)</a>| YES | No | YES | Homework Reviews:<br>&emsp; Mo 6pm PT<br>Global Recitations:<br>&emsp; We 6pm PT | YES | YES | YES | In-person labs:<br>&emsp; Weekends, varied | YES | <a href="https://makerspace.ca/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="williammary">William & Mary (VA, USA)</a>| YES | YES | YES | Global Recitations:<br>&emsp; Mo 4-6pm ET<br>Office Hours:<br>&emsp; Tu 1-2pm ET &<br>&emsp; Fr 2-3pm ET | YES | YES | | Open lab hours: TBA | YES | <a href="https://sites.google.com/view/sahalab/home">{{%icon external-link-alt%}}</a> |
 {.global-node-table style="line-height:normal;"}
 
