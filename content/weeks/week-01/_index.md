@@ -18,10 +18,10 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
-**Lecture: Principles & Practices**\
+**Principles & Practices**\
 David Kong, George Church, Joe Jacobson, Megan Palmer
 
-(The Lecture recording will be posted here when available.)
+(The recording will be posted here when available)
 
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
@@ -31,10 +31,10 @@ David Kong, George Church, Joe Jacobson, Megan Palmer
 {{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
-**Topics: Principles, Ethics, Practices**\
+**Principles, Ethics, Practices**\
 Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 
-(The Recitation recording and slides will be posted here when available.)
+(The recording and slides will be posted here when available)
 
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)

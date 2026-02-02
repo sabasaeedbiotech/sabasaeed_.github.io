@@ -4,7 +4,7 @@ linkTitle: "Week 3 (Feb 17)"
 weight: 130
 description: |
   ***No Lecture this week!***\
-  **Lab:** Opentrons Art
+  **Lab: Opentrons Art**
 ---
 
 ![cover image]()
@@ -15,22 +15,19 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
-<div class="notices-sidebyside">
+<div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 17)" %}}
 
-NO LECTURE THIS WEEK!
+***NO LECTURE THIS WEEK!***
 
-<!-- replace the above placeholder line with the line (with correct link):
- !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
- !-- if you feel like it you can also list 2-3 of the main topics covered. -->
-<!-- on the off chance we have slides, link them here as well. -->
-
-{{% /notice %}}
+{{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Feb 18)" %}}
 
-Lab automation: autonomous lab intro
+**Lab automation: autonomous lab intro**\
+Ronan Donovan, Alex Tran
 
-The Recitation recording and recitation slides will be posted here when Zoom releases it.
+(The recording and slides will be posted here when available)
+
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
  !--
@@ -38,10 +35,10 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-Visit this week's [**Lab page**](lab/) to see Lab details.
+[**Lab: Opentrons Art**](lab/)
 
 <br>
 
