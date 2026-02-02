@@ -18,6 +18,9 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 <div class="notices-sidebyside">
 {{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
+Lecture: Principles & Practices.\
+David Kong, George Church, Joe Jacobson, Megan Palmer
+
 The Lecture recording will be posted here when Zoom releases it.
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
@@ -27,7 +30,8 @@ The Lecture recording will be posted here when Zoom releases it.
 {{% /notice %}}
 {{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
-Topics: Principles, Ethics, Practices.
+Topics: Principles, Ethics, Practices.\
+Subastian Kamau, Greg Galperin
 
 The Recitation recording and recitation slides will be posted here when Zoom releases it.
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
@@ -40,7 +44,7 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
 {{% /notice %}}
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-Visit this week's [**Lab page**](lab/) to see Lab details.
+[**Lab: Pipetting**](lab/)
 
 <br>
 
