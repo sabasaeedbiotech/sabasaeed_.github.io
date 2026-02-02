@@ -15,8 +15,8 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
-<div class="notices-sidebyside">
-{{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}	<!---------- start lecture block ---------->
+<div class="notices-sidebyside">				<!---------- start lecture block ---------->
+{{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
 **Lecture: Principles & Practices**\
 David Kong, George Church, Joe Jacobson, Megan Palmer
@@ -28,8 +28,8 @@ David Kong, George Church, Joe Jacobson, Megan Palmer
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
-{{% /notice %}}
-{{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}	<!---------- start recitation block ---------->
+{{% /notice %}}							<!---------- start recitation block ---------->
+{{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
 **Topics: Principles, Ethics, Practices**\
 Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
@@ -43,8 +43,8 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
-{{% /notice %}}
-{{% notice style="magenta" title="Lab" icon="flask" %}}		<!---------- start lab block ---------->
+{{% /notice %}}							<!---------- start lab block ---------->
+{{% notice style="magenta" title="Lab" icon="flask" %}}
 
 [**Lab: Pipetting**](lab/)
 
