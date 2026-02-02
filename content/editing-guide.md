@@ -99,8 +99,6 @@ If a page is in a `{{%/* children type="card" */%}}` (or `childrenof`) card list
   [Markdown Cheat Sheet](https://markdownguide.offshoot.io/cheat-sheet/) and
   [Full (Markdown) Guide](https://mcshelby.github.io/hugo-theme-relearn/authoring/markdown/)
   This is linked from every one of your generated pages: "Resources" (lower left) &rightarrow; "Editing Guide"
-* Stuck puzzling over how to format something using markdown?  AI LLMs are actually pretty good at giving suggestions;
-  tell them you're using "hugo-theme-relearn" for targeted advice on formatting *BUT NOT CONTENT!*
 * ASK FOR HELP!  in the [Editing/Publishing category on forum.htgaa.org](https://forum.htgaa.org/c/general/editing-publishing/26).
   Don't spend days fighting a problem someone can help solve in minutes!
 
@@ -112,10 +110,12 @@ If a page is in a `{{%/* children type="card" */%}}` (or `childrenof`) card list
   [second "family" name](https://2026a.htgaa.org/2026a/course-pages/editing-guide/#markdown)?
 * **Mysterious ![icon](../chrome-broken-image-icon.png?classes=inline&height=1lh "Chrome's icon for a broken image") or
   ![icon](../safari-broken-image-icon.png?classes=inline&height=1lh "Safari's icon for a broken image")?**  You have an image link
-  `![]()` with an incorrect filename or path.
+  `![]()` with an incorrect filename or path.  <!-- images in same dir as this file need ../ since it expects we're in a bundle -->
 * On a markdown page in [edit.htgaa.org](https://edit.htgaa.org/) is the **pencil icon not clickable** to edit / does it say
   **"You must fork this repository to make or propose changes to this file"**?  You're not logged in (or you're trying to edit
   someone else's pages).
+* Stuck puzzling over how to format something using markdown?  AIs (LLMs) are actually pretty good at markdown;
+  tell them you're using "hugo-theme-relearn" for targeted advice on formatting *BUT NOT CONTENT!*
 
 <!-------------------------------------------------------------------------------------------------------------------------------->
 
