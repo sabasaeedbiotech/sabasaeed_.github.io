@@ -90,6 +90,30 @@ You can even use images you have uploaded to other directories: `![](labs/labima
 If a page is in a `{{%/* children type="card" */%}}` (or `childrenof`) card listing, add an image in the child's directory with the the word `feature` anywhere in its filename and the card for that child will display the featured image.
 
 
+## Tips
+#### Good Practices
+* Get content in first – just type text! – then add markdown for formatting later.
+* Add/change a bit at a time; save ("Commit") often and view the results right away.
+* Browse & copy markdown/layout tricks freely from anyone &mdash; *BUT NOT CONTENT!*
+* Need some markdown tips?  See the [HTGAA Editing Guide](/editing-guide/), which also links to a
+  [Markdown Cheat Sheet](https://markdownguide.offshoot.io/cheat-sheet/) and
+  [Full (Markdown) Guide](https://mcshelby.github.io/hugo-theme-relearn/authoring/markdown/)
+  This is linked from every one of your generated pages: "Resources" (lower left) &rightarrow; "Editing Guide"
+* ASK FOR HELP!  in the [Editing/Publishing category on forum.htgaa.org](https://forum.htgaa.org/c/general/editing-publishing/26).
+  Don't spend days fighting a problem someone can help solve in minutes!
 
+#### Common Symptoms & Solutions
+* **Not seeing the change you expected?**  Wait 5 secs, reload; then check the Build Failure log.
+* Build is all-or-nothing – a breaking mistake on one page will prevent **all your** pages from being built/redeployed!
+* **Unexpected line break?**  Check for &ge;2 trailing spaces on end of previous line.
+* **Icon not displaying?**  Be sure it's from their Free collection, not any of the Pro (paid) collections.  Does it need a
+  [second "family" name](https://2026a.htgaa.org/2026a/course-pages/editing-guide/#markdown)?
+* **Mysterious ![icon](chrome-broken-image-icon.png?classes=inline&height=1lh "Chrome's icon for a broken image") or
+  ![icon](safari-broken-image-icon.png?classes=inline&height=1lh "Safari's icon for a broken image") ?**  You have an image link
+  `![]()` with an incorrect filename or path.
+* On a markdown page in <edit.htgaa.org> is the **pencil icon not clickable** to edit / does it say
+  **"You must fork this repository…"**?  You're not logged in.
+
+--------------------------------------------------------------------------------------------------------------------------------
 
 [^hugo]: Specifically, your markdown is processed by [Hugo](https://gohugo.io/), a leading *"static site generator"*, using the [Relearn](https://mcshelby.github.io/hugo-theme-relearn/) theme.

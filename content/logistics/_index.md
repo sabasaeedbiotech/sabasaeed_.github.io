@@ -28,7 +28,7 @@ weight: 10
 {{% tab title="Labs (MIT)" icon="flask" %}}
 - **Thursdays and Fridays, 2-5 PM ET**
 - **Room**: 68-083
-- Week-specific sessions and protocols appear on each week's **Lab** page.
+- Week-specific sessions and protocols appear on each [week](/weeks/)'s **Lab** page.
 {{% /tab %}}
 
 {{% tab title="Office hours" icon="clock" %}}
