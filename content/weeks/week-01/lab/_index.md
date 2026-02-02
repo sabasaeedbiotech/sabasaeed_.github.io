@@ -107,6 +107,12 @@ You must watch or be able to understand the following videos:
 {{% card image="pcr-tube-strip.png" title="PCR Tube Strip" %}}{{% /card %}}
 {{% /cards %}}
 
+<div class="figure-row">
+{{< figure src="eppendorf-tube.png" caption="Eppendorf Tube" class="figure-for-3wide" >}}
+{{< figure src="pcr-tube-strip.png" caption="PCR Tube Strip" class="figure-for-3wide" >}}
+</div>
+
+
 * **Pipettes**
   * P20: 1-20uL of liquid
   * P200: 20-200uL

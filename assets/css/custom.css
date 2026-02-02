@@ -40,3 +40,15 @@
   width: auto;
   height: auto;
 }
+
+
+/* put multiple figures side-by-side on a single line (row) */
+.figure-row { /* put this on an enclosing element, e.g div */
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+.figure-for-3wide { /* {{< figure src="" class="figure-for-3wide" >}} */
+  margin: 0;
+  flex: 0 1 30%;
+}
