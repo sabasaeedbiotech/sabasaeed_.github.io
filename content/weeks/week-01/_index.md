@@ -16,24 +16,26 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
 <div class="notices-sidebyside">
-{{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
+{{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}	<!---------- start lecture block ---------->
 
-Lecture: Principles & Practices.\
+**Lecture: Principles & Practices**\
 David Kong, George Church, Joe Jacobson, Megan Palmer
 
-The Lecture recording will be posted here when Zoom releases it.
+(The Lecture recording will be posted here when Zoom releases it.)
+
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
 {{% /notice %}}
-{{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
+{{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}	<!---------- start recitation block ---------->
 
-Topics: Principles, Ethics, Practices.\
-Subastian Kamau, Greg Galperin
+**Topics: Principles, Ethics, Practices**\
+Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 
-The Recitation recording and recitation slides will be posted here when Zoom releases it.
+(The Recitation recording and slides will be posted here when available.)
+
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
  !--
@@ -42,7 +44,7 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab" icon="flask" %}}		<!---------- start lab block ---------->
 
 [**Lab: Pipetting**](lab/)
 
