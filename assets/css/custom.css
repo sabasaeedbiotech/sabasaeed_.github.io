@@ -51,7 +51,7 @@
 .figure-for-3wide { /* {{< figure src="" class="figure-for-3wide" >}} */
   margin: 0;
   flex: 0 1 30%;
-/*  aspect-ratio: 1/1;*/
+  aspect-ratio: 1/1;
 }
 .figure-for-3wide figcaption {
   font-size: large;
