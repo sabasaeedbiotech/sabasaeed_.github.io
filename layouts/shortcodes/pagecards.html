@@ -89,10 +89,15 @@
     {{/* choose match target: directory or full path */}}
     {{- $isDirPattern := strings.HasSuffix $p "/" -}}
 
+    {{/* iterate all site pages and skip entries that have no file information */}}
     {{- range site.Pages }}
-      {{- $subject := cond $isDirPattern .File.Dir .File.Path -}}
-      {{- if and (strings.HasPrefix $subject $prefix) (strings.HasSuffix $subject $suffix) }}
-        {{- $matches = $matches | append . -}}
+      {{- $pg := . -}}
+      {{- with $pg.File }}
+        {{- /* choose match target: directory or full path */ -}}
+        {{- $subject := cond $isDirPattern .Dir .Path -}}
+        {{- if and (strings.HasPrefix $subject $prefix) (strings.HasSuffix $subject $suffix) }}
+          {{- $matches = $matches | append $pg -}}
+        {{- end }}
       {{- end }}
     {{- end }}
 
