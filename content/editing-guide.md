@@ -110,8 +110,8 @@ If a page is in a `{{%/* children type="card" */%}}` (or `childrenof`) card list
 * **Unexpected line break?**  Check for &ge;2 trailing spaces on end of previous line.
 * **Icon not displaying?**  Be sure it's from their Free collection, not any of the Pro (paid) collections.  Does it need a
   [second "family" name](https://2026a.htgaa.org/2026a/course-pages/editing-guide/#markdown)?
-* **Mysterious ![icon](/chrome-broken-image-icon.png?classes=inline&height=1lh "Chrome's icon for a broken image") or
-  ![icon](/safari-broken-image-icon.png?classes=inline&height=1lh "Safari's icon for a broken image")?**  You have an image link
+* **Mysterious ![icon](../chrome-broken-image-icon.png?classes=inline&height=1lh "Chrome's icon for a broken image") or
+  ![icon](../safari-broken-image-icon.png?classes=inline&height=1lh "Safari's icon for a broken image")?**  You have an image link
   `![]()` with an incorrect filename or path.
 * On a markdown page in [edit.htgaa.org](https://edit.htgaa.org/) is the **pencil icon not clickable** to edit / does it say
   **"You must fork this repository to make or propose changes to this file"**?  You're not logged in (or you're trying to edit
