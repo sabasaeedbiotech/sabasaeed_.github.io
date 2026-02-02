@@ -21,7 +21,7 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 **Lecture: Principles & Practices**\
 David Kong, George Church, Joe Jacobson, Megan Palmer
 
-(The Lecture recording will be posted here when Zoom releases it.)
+(The Lecture recording will be posted here when available.)
 
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
