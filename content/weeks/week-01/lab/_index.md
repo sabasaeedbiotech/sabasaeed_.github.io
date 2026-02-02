@@ -102,11 +102,6 @@ You must watch or be able to understand the following videos:
 
 **Materials**
 
-{{% cards %}}
-{{% card image="eppendorf-tube.png" title="Eppendorf Tube" %}}{{% /card %}}
-{{% card image="pcr-tube-strip.png" title="PCR Tube Strip" %}}{{% /card %}}
-{{% /cards %}}
-
 <div class="figure-row">
 {{< figure src="eppendorf-tube.png" caption="Eppendorf Tube" class="figure-for-3wide" >}}
 {{< figure src="pcr-tube-strip.png" caption="PCR Tube Strip" class="figure-for-3wide" >}}
