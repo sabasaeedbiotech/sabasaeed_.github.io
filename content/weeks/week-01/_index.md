@@ -144,7 +144,7 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit,” (1) plea
 *(To be added after lecture)*
 
 
-> [!note]
+> [!important]
 > As with all assignments in HTGAA, be sure to write up this Homework on your HTGAA website in <https://edit.htgaa.org/> in order to receive credit.
 
 
