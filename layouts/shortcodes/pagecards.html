@@ -1,0 +1,162 @@
+{{/* 
+  pagecards shortcode
+  -------------------
+  Build a Relearn-style card grid from an explicit list of content paths.
+
+  Usage examples:
+
+    Single pages (no wildcards):
+      {{< pagecards paths="docs/week-01/lab, docs/week-02/lab" >}}
+
+    Wildcards by directory (matches .File.Dir):
+      {{< pagecards paths="weeks/week-*/lab/" >}}
+
+    Mixed:
+      {{< pagecards paths="weeks/week-*/lab/, extras/bonus-lab" >}}
+
+  Parameters:
+
+    paths        (required)  Comma-separated list of paths or wildcard patterns.
+                             - If the pattern contains no "*", it is treated as a direct page path.
+                             - If the pattern contains "*", it is treated as a simple glob:
+                               prefix*suffix matched against .File.Dir (if pattern ends with "/")
+                               or .File.Path (otherwise).
+
+    description  (optional)  true/false, default true.
+                             If true, each card body shows the page Description or Summary.
+
+    image        (optional)  true/false, default true.
+                             If true, each card uses the first image returned by
+                             partial "_funcs/get-page-images" (e.g. the featured image).
+
+    template     (optional)  Card template name, default "default".
+                             This plugs into Relearn's card template system.
+*/}}
+
+{{- /* read and validate the required 'paths' parameter */ -}}
+{{- $rawPaths := .Get "paths" -}}
+{{- if not $rawPaths -}}
+  {{- errorf "pagecards: missing required 'paths' parameter (called from %q)" .Page.File.Path -}}
+{{- end -}}
+
+{{- /* read optional flags and normalize booleans */ -}}
+{{- $withDescription := .Get "description" | default true -}}
+{{- if eq (printf "%T" $withDescription) "string" -}}
+  {{- $withDescription = eq (lower $withDescription) "true" -}}
+{{- end -}}
+
+{{- $withImage := .Get "image" | default true -}}
+{{- if eq (printf "%T" $withImage) "string" -}}
+  {{- $withImage = eq (lower $withImage) "true" -}}
+{{- end -}}
+
+{{- $template := .Get "template" | default "default" -}}
+
+{{- /* split the comma-separated path list into individual patterns */ -}}
+{{- $pathList := split $rawPaths "," -}}
+
+{{- /* collect all matched pages (including wildcard results) */ -}}
+{{- $targets := slice -}}
+
+{{- range $pathList }}
+  {{- $p := strings.TrimSpace . -}}
+  {{- if not $p }}
+    {{- continue }}
+  {{- end }}
+
+  {{- $matches := slice -}}
+
+  {{- /* handle non-wildcard: resolve as a single page */ -}}
+  {{- if not (strings.Contains $p "*") -}}
+    {{- $pageExact := or (site.GetPage $p) (.Page.GetPage $p) -}}
+    {{- with $pageExact }}
+      {{- $matches = $matches | append . -}}
+    {{- else }}
+      {{- errorf "pagecards: could not resolve path %q (called from %q)" $p $.Page.File.Path -}}
+    {{- end -}}
+  {{- else -}}
+    {{- /* handle wildcard pattern using simple prefix*suffix matching */ -}}
+
+    {{- $parts := split $p "*" -}}
+    {{- $prefix := index $parts 0 -}}
+    {{- $suffix := "" -}}
+    {{- if gt (len $parts) 1 -}}
+      {{- $suffix = index $parts (sub (len $parts) 1) -}}
+    {{- end -}}
+
+    {{- /* choose match target: directory or full path */ -}}
+    {{- $isDirPattern := strings.HasSuffix $p "/" -}}
+
+    {{- range site.Pages }}
+      {{- $subject := cond $isDirPattern .File.Dir .File.Path -}}
+      {{- if and (strings.HasPrefix $subject $prefix) (strings.HasSuffix $subject $suffix) }}
+        {{- $matches = $matches | append . -}}
+      {{- end }}
+    {{- end }}
+
+    {{- if not (gt (len $matches) 0) -}}
+      {{- warnf "pagecards: wildcard %q did not match any pages (called from %q)" $p $.Page.File.Path -}}
+    {{- end -}}
+  {{- end -}}
+
+  {{- /* add all matches for this pattern to the global target list */ -}}
+  {{- range $matches }}
+    {{- $targets = $targets | append . -}}
+  {{- end }}
+{{- end }}
+
+{{- /* prepare final card list and deduplicate by RelPermalink */ -}}
+{{- $cards := slice -}}
+{{- $seen := slice -}}
+
+{{- range $targets }}
+  {{- $target := . -}}
+
+  {{- /* skip duplicates across overlapping patterns */ -}}
+  {{- if in $seen $target.RelPermalink }}
+    {{- continue }}
+  {{- end -}}
+  {{- $seen = $seen | append $target.RelPermalink -}}
+
+  {{- /* compute title */ -}}
+  {{- $title := $target.LinkTitle | default $target.Title -}}
+
+  {{- /* compute description if enabled */ -}}
+  {{- $description := "" -}}
+  {{- if $withDescription -}}
+    {{- $description = trim (or $target.Description $target.Summary | plainify | htmlUnescape) "\n\r\t " -}}
+  {{- end -}}
+
+  {{- /* compute card image if enabled, using Relearn's helper */ -}}
+  {{- $cardImage := "" -}}
+  {{- if $withImage -}}
+    {{- $images := partial "_funcs/get-page-images" $target -}}
+    {{- with index $images 0 }}
+      {{- if .Image }}
+        {{- $cardImage = .Image.Name }}
+      {{- else }}
+        {{- $cardImage = .RelPermalink }}
+      {{- end }}
+    {{- end }}
+  {{- end -}}
+
+  {{- /* append card descriptor in the format expected by shortcodes/cards.html */ -}}
+  {{- $cards = $cards | append (dict
+        "content"  $description
+        "href"     $target.RelPermalink
+        "image"    $cardImage
+        "title"    $title
+        "template" $template
+        "params"   (dict
+          "page" $target
+        )
+  ) -}}
+{{- end }}
+
+{{- /* render cards only if at least one page was resolved */ -}}
+{{- if gt (len $cards) 0 -}}
+  {{- partial "shortcodes/cards.html" (dict
+        "page"    .Page
+        "content" $cards
+  ) -}}
+{{- end }}
