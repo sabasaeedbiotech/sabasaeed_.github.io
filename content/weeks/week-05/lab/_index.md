@@ -1,5 +1,12 @@
 ---
 title: "Lab (Week 5) — Protein Design Part II"
+linkTitle: "Week 5 Lab (Mar 5 & 6)"
+weight: 150
+description: |
+  **Protein Design Part II**
+menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-05/weekicon-bluehelix.featured.png"
 ---
 
 
