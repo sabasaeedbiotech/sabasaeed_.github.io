@@ -186,7 +186,7 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do 
 --------------------------------------------------------------------------------------------------------------------------------
 
 
-<details><summary>{{% icon book-open %}} Reading & Resources (click to expand)</summary>
+<details><summary>## {{% icon book-open %}} Reading & Resources (click to expand)</summary>
 
 ### Lab-specific
 - [Unit conversion & significant figures — Crash Course](https://thecrashcourse.com/courses/unit-conversion-significant-figures-crash-course-chemistry-2/)
