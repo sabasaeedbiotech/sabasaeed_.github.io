@@ -46,9 +46,9 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
-[**Lab: Pipetting**](lab/)
-<br>
+\
+[**Lab: Pipetting**](lab/)\
+\
 
 {{% /notice %}}
 </div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
