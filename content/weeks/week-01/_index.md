@@ -113,13 +113,6 @@ Reflecting on what you learned and did in class this week, outline any ethical c
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-### Assignment (Final Project) -- Due as part of your Final Project presentation (not Feb 10)
-
-{{% who-must-do MH="Required" CL="Required" %}}
-As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
-
---------------------------------------------------------------------------------------------------------------------------------
-
 ### Assignment (Lab Preparation) &mdash; DUE BY START OF FEB 10 LECTURE
 
 <!-- You can put an X in place of the space in the [ ] below to mark them as checked, e.g. [X] -->
@@ -139,20 +132,22 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 ### Assignment (Week 1 Faculty Questions) &mdash; DUE BY START OF FEB 10 LECTURE
 {{% who-must-do MH="Required" CL="Required" %}}
 
-###### Homework Question from Professor Jacobson:
+Answer each section.
+
+#### Homework Question from Professor Jacobson:
 *(To be added after lecture)*
 
-###### Homework Questions from Dr. LeProust:
+#### Homework Questions from Dr. LeProust:
 1) What's the most commonly used method for oligo synthesis currently?
 2) Why is it difficult to make oligos longer than 200nt via direct synthesis?
 3) Why can't you make a 2000bp gene via direct oligo synthesis?
 
-###### Homework Questions from George Church:
+#### Homework Questions from George Church:
 **Choose ONE** of the following three questions to answer; and please cite AI prompts or paper citations used, if any.
-1) *[Using Google & Prof. Church's slide #4] What are the 10 essential amino acids in all animals and how does this affect your
+1) *[Using Google & Prof. Church's slide #4]* What are the 10 essential amino acids in all animals and how does this affect your
    view of the "Lysine Contingency"?
-2) *[Given slides #2 & 4 (`AA`:`NA` and `NA`:`NA` codes)] What code would you suggest for `AA`:`AA` interactions?
-3) [(Advanced students)] Given the one paragraph abstracts for these *real 2026* grant programs sketch a response to one of them
+2) *[Given slides #2 & 4 (`AA`:`NA` and `NA`:`NA` codes)]* What code would you suggest for `AA`:`AA` interactions?
+3) *[(Advanced students)]* Given the one paragraph abstracts for these *real 2026* grant programs sketch a response to one of them
    or devise one of your own: 
    * <https://arpa-h.gov/explore-funding/programs/boss>
    * <https://www.darpa.mil/research/programs/smart-rbc>
@@ -163,7 +158,16 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 ### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
 
 {{% who-must-do MH="Required" CL="Required" %}}
-In preparation for Week 2's lecture on “DNA Read, Write, and Edit,” (1) please review slides from Professors Jacobson and Church and (2) please review the associated papers that are referenced in the slides. 
+In preparation for Week 2's lecture on “DNA Read, Write, and Edit," do both of the following:
+1) Please review slides from Professors Jacobson and Church.
+2) Please review the associated papers that are referenced in the slides. 
+
+--------------------------------------------------------------------------------------------------------------------------------
+
+### Assignment (Final Project) -- Due as part of your Final Project presentation (not Feb 10)
+
+{{% who-must-do MH="Required" CL="Required" %}}
+As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
