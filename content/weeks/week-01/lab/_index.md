@@ -6,7 +6,7 @@ menuPre: '<i class="fa-solid fa-flask"></i>'
 params:
   math: true
 images:
-  - "../weekicon-pipette.featured.png"
+  - "weeks/week-01/weekicon-pipette.featured.png"
 description: |
   **Introduction to Pipetting and Dilutions**
 ---
