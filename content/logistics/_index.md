@@ -73,7 +73,7 @@ Looking for more detail about the course?  Check out the [HTGAA Course FAQ](http
 --------------------------------------------------------------------------------------------------------------------------------
 
 
-### MIT/Harvard Teaching Assistants
+### 2025 MIT/Harvard Teaching Assistants
 
 - Lauren “Ren” Ramlan (MIT)
 - Michelle Yue (Harvard)
@@ -92,7 +92,7 @@ Looking for more detail about the course?  Check out the [HTGAA Course FAQ](http
 - Kanna Momose (MIT)
 - [Lennart Justen](https://www.notion.so/c08dceef300f4390b230d53c329f37f7?pvs=21) (MIT)
 
-## Global TAs
+## 2025 Global TAs
 
 - [Adrian Filips](https://www.notion.so/031197c80dbf4bc18be0c2c2cf77fda1?pvs=21) (Ottawa Bio Community, Canada)
 - [Alejandro (Alec) Cadillo-Valverde](https://www.notion.so/d0e27a8244c24f3bbb3b80380b8918a4?pvs=21) (Lima, Peru)

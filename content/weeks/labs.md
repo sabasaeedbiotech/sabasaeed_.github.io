@@ -1,5 +1,5 @@
 ---
-title: "Weekly Labs"
+title: "All Weekly Labs"
 hidden: true
 ---
 
