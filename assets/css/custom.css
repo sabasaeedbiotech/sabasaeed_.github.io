@@ -29,6 +29,9 @@
 .notices-sidebyside > .box > .box-content {
   flex: 1 1 auto !important;       /* take all remaining height *
 }*/
+.notices-sidebyside a {
+  font-weight: 500;                /* normal 300 on colored notice backgrounds are hard to see */
+}
 
 
 /* resize images to fit inside card rather than cropping */
