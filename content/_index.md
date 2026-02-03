@@ -65,8 +65,10 @@ No prior background is required or assumed.
 The Spring 2026 semester of HTGAA is under way and applications are closed.
 Applications for future semesters will open typically in January and August.
 
+<!--
 ##### Course lectures begin Feb 3, 2026!
-{align="center"}
+ -->
+
 <!-------- DO NOT REMOVE ANY OF THE ABOVE APPLICATION-RELATED CONTENT -- ONLY COMMENT IT OUT!!  We'll use it all again! -------->
 
 ![HTGAA Spring 2026 Poster](htgaa-2026spring-poster.png)
