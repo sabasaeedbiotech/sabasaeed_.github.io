@@ -132,7 +132,7 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 ### Assignment (Week 1 Faculty Questions) &mdash; DUE BY START OF FEB 10 LECTURE
 {{% who-must-do MH="Required" CL="Required" %}}
 
-Answer each section.
+Answer the questions in each faculty meber's section.
 
 #### Homework Question from Professor Jacobson:
 *(To be added after lecture)*
