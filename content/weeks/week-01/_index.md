@@ -59,11 +59,13 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 ## {{% icon list-ol %}} Homework &mdash; DUE BY START OF FEB 10 LECTURE
 
 ### Documentation
+
 Make sure to document every step of the in-silico and lab experiments. Make sketches, screenshots, notes, drawings - anything that helps you - and others understand the experiment.
 
 Your Documentation should help you - and others - to understand the topic. Don't be afraid to add things that don't work. Show your failures - and how you overcame them. Your Documentation should be a description of the amazing journey you are on!
 
 ### Overview
+
 Ethics, safety, and security are essential considerations throughout (and beyond!) this class. We have therefore designed the Class Assignment this week to give you a strong foundation, and then will ask you to reflect each week and in the design of your final project.
 
 {{% notice style="primary" icon="question" title="Questions?" %}}
