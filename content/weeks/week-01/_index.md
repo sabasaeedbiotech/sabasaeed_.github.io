@@ -113,6 +113,13 @@ Reflecting on what you learned and did in class this week, outline any ethical c
 
 --------------------------------------------------------------------------------------------------------------------------------
 
+### Assignment (Final Project) -- Due as part of your Final Project presentation (not Feb 10)
+
+{{% who-must-do MH="Required" CL="Required" %}}
+As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
+
+--------------------------------------------------------------------------------------------------------------------------------
+
 ### Assignment (Lab Preparation) &mdash; DUE BY START OF FEB 10 LECTURE
 
 <!-- You can put an X in place of the space in the [ ] below to mark them as checked, e.g. [X] -->
@@ -161,13 +168,6 @@ Answer the questions in each faculty meber's section.
 In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do both of the following:
 1) Review slides from Professors Jacobson and Church.
 2) Review the associated papers that are referenced in the slides. 
-
---------------------------------------------------------------------------------------------------------------------------------
-
-### Assignment (Final Project) -- Due as part of your Final Project presentation (not Feb 10)
-
-{{% who-must-do MH="Required" CL="Required" %}}
-As part of your final project, design one or more strategies to ensure that your project, and what it enables, contributes to growing an ethical biological future.
 
 --------------------------------------------------------------------------------------------------------------------------------
 
