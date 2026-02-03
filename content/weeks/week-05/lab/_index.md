@@ -10,11 +10,12 @@ images:
 ---
 
 
-<iframe style="width:100%; height:100vh;" src="https://howtogrowalmostanything.notion.site/ebd//143387c9c1e980c68bf5d04dbb23f020" width="100%" height="600"  />
+<iframe src="https://howtogrowalmostanything.notion.site/ebd//143387c9c1e980c68bf5d04dbb23f020" width="100%" height="600"  />
 
 
 <!--
-
+style="width:100%; height:100vh;" 
+frameborder="0" allowfullscreen
 --------------------------------------------------------------------------------------------------------------------------------
 
 # Lab Material for TAs/Nodes
