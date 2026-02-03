@@ -20,7 +20,7 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 **Principles & Practices**\
 David Kong\
-George Church [[slides]]({{"lecture-slides/slides-lecture-1-church.pdf"|relURL}})\
+George Church [[slides]](slides-lecture-1-church.pdf)\
 Joe Jacobson
 
 (The recording will be posted here when available)
