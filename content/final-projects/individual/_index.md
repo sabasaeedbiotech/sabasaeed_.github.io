@@ -25,7 +25,12 @@ Links will be available later in the semester:
 - {{% icon "people-group" %}} (A schedule of MIT/Harvard TA availability for lab work)
 - {{% icon "calendar-days" %}} (Signup sheet for MIT/Harvard Lab slots)
 
----
+--------------------------------------------------------------------------------------------------------------------------------
+
+<iframe src="https://docs.google.com/document/d/e/2PACX-1vRrrK8h0rZUUXkAbRfpwtAH0qERZ6rZsTEY1TXyb3cqaRzbaBeyfEDQbC8mxihNr2fCWX3DdHtcXxbU/pub?embedded=true"></iframe>
+
+
+<!-- I think this content was markdowned from the 2025 writeup?  commenting all out for now, might be useful markdownifying 2026
 
 ## **SECTION 1: ABSTRACT**
 
@@ -226,3 +231,5 @@ What are the next immediate steps you would like to take? What is your short ter
 * [Danny Chen](https://htgaa.club/dannychen/)
 * [Laura Maria Gonzalez](https://fab.cba.mit.edu/classes/S63.21/student_sites/lmzalez/index.html)
 * [Dominika Wawrzyniak](https://htgaa.club/dominikawa/)
+
+-->
