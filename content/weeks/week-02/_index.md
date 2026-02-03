@@ -44,7 +44,7 @@ Ice Kiattisewee
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 12 - 13)" icon="flask" %}}
 
 \
 [**Lab: DNA Gel Art**](lab/)
