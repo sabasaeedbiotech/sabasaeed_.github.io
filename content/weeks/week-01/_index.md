@@ -143,7 +143,7 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 ### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
 {{% who-must-do MH="Required" CL="Required" %}}
 
-In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please review both of the following materials:
+In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please review these materials:
 1) Review slides from Professors Jacobson and Church.
 2) Review the associated papers that are referenced in the slides. 
 
