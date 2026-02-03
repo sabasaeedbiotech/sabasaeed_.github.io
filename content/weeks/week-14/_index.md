@@ -29,8 +29,9 @@ Suzanne Lee, Christina Agapakis
 {{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, May 6)" %}}
 
-<br>
+\
 **TBD**
+
 <br>
 
 (The recording and slides will be posted here when available)

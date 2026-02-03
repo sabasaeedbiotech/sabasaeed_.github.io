@@ -16,8 +16,9 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 17)" %}}
 
-<br>
+\
 ***NO LECTURE THIS WEEK!***
+
 <br>
 
 {{% /notice %}}							<!---------- start recitation block ---------->
