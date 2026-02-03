@@ -20,8 +20,9 @@ images:
 <!-- in google docs/sheets/slides: File -> Share -> Publish to Web & paste the provided URL in the href="" fields here.
      for Lab Inventory, share only this lab's specific tab to the get URL to enter here. -->
 {{% button href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTfGhBxYIAAl3VHkHoIEYCj_xRIHwu0-CcuT146u5OGsBXlodghFisqgQp4_aYba1zbri_gbqkiHhCX/pubhtml?gid=591146691&single=true" icon="arrow-up-right-from-square" style="grey" %}} Lab Inventory {{% /button %}}
-{{/*
+<!--
 {{% button href="" icon="arrow-up-right-from-square" style="orange" %}} Lab Prep / TA Manual {{% /button %}}
 > [!warning] ## NEED HREF HERE
 </div>
-*/}}
+
+-->

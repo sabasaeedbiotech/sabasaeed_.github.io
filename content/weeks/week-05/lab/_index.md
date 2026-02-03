@@ -9,7 +9,7 @@ images:
   - "weeks/week-05/weekicon-bluehelix.featured.png"
 ---
 
-{{/*
+<!--
 ![cover image]()
 
 
@@ -19,10 +19,11 @@ images:
 
 <div style="text-align:center;">
 <!-- in google docs/sheets/slides: File -> Share -> Publish to Web & paste the provided URL in the href="" fields here.
-     for Lab Inventory, share only this lab's specific tab to the get URL to enter here. -->
+     for Lab Inventory, share only this lab's specific tab to the get URL to enter here. -- >
 {{% button href="" icon="arrow-up-right-from-square" style="grey" %}} Lab Inventory {{% /button %}}
 {{% button href="" icon="arrow-up-right-from-square" style="orange" %}} Lab Prep / TA Manual {{% /button %}}
 </div>
 
 > [!warning] ## NEED HREFS HERE
 */}}
+-->
