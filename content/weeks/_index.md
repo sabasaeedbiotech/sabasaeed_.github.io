@@ -8,4 +8,4 @@ weight: 20
 {{< children type="card" description="true" >}}
 </div>
 
-## [Switch to viewing Labs](/labs/)
+<bra<br><h2 style="text-align:center;">[Switch view to Labs](/weeks/)</h2>

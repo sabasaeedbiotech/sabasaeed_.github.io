@@ -7,5 +7,5 @@ hidden: true
 {{% pagecards paths="weeks/week-*/lab/" %}}
 </div>
 
-
-## [Switch to viewing Lectures/Recitations](/weeks/)
+<br>
+## [Switch view to Lectures/Recitations](/weeks/)
