@@ -27,8 +27,8 @@ Links will be available later in the semester:
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-<iframe src="https://docs.google.com/document/d/e/2PACX-1vRrrK8h0rZUUXkAbRfpwtAH0qERZ6rZsTEY1TXyb3cqaRzbaBeyfEDQbC8mxihNr2fCWX3DdHtcXxbU/pub?embedded=true"></iframe>
-
+<iframe style="width:100%; height:100vh;" src="https://docs.google.com/document/d/e/2PACX-1vRrrK8h0rZUUXkAbRfpwtAH0qERZ6rZsTEY1TXyb3cqaRzbaBeyfEDQbC8mxihNr2fCWX3DdHtcXxbU/pub?embedded=true"></iframe>
+<h5 style="margin-top:0; text-align:center;"><a href="https://docs.google.com/document/d/e/2PACX-1vRrrK8h0rZUUXkAbRfpwtAH0qERZ6rZsTEY1TXyb3cqaRzbaBeyfEDQbC8mxihNr2fCWX3DdHtcXxbU/pub?embedded=true">(View Full Screen)</a></h5>
 
 <!-- I think this content was markdowned from the 2025 writeup?  commenting all out for now, might be useful markdownifying 2026
 
