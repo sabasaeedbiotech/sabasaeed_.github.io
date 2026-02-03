@@ -20,7 +20,7 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 **Principles & Practices**\
 David Kong\
-George Church <!--[[slides]](slides-lecture-1-church.pdf)-->\
+George Church\
 Joe Jacobson
 
 (The recording will be posted here when available)
@@ -144,7 +144,7 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 {{% who-must-do MH="Required" CL="Required" %}}
 
 In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please review these materials:
-1) Lecture 2 slides from Professors Jacobson and Church.
+1) Lecture 2 slides from Professors Jacobson and [Church](../week-02/slides-lecture-1-church.pdf).
 2) The associated papers that are referenced in those slides.
 
 In addition, answer these questions in each faculty member's section:
