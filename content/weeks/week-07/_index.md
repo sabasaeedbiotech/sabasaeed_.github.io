@@ -43,7 +43,7 @@ Evan Holbrook, Ren Ramlan
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 19 - 20)" icon="flask" %}}
 
 \
 [**Lab: Neuromorphic Circuits**](lab/)

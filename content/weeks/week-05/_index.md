@@ -14,7 +14,7 @@ This week we learn how cutting-edge AI and protein language models are used to d
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
-{{% notice style="blue" title="Lecture (Tues, Mar3)" %}}
+{{% notice style="blue" title="Lecture (Tues, Mar 3)" %}}
 
 **Protein Design Part II**\
 Pranam Chatterjee, Gabriele Corso
@@ -27,7 +27,7 @@ Pranam Chatterjee, Gabriele Corso
 <!-- on the off chance we have slides, link them here as well. -->
 
 {{% /notice %}}							<!---------- start recitation block ---------->
-{{% notice style="cyan" title="Recitation (Wed, Mar4)" %}}
+{{% notice style="cyan" title="Recitation (Wed, Mar 4)" %}}
 
 **Phage Therapy**\
 Suvin Sundararajan, Dominika Wawrzyniak
@@ -42,7 +42,7 @@ Suvin Sundararajan, Dominika Wawrzyniak
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 5 - 6)" icon="flask" %}}
 
 \
 [**Lab: Protein Design II**](lab/)

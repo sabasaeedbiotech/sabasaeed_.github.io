@@ -42,7 +42,7 @@ Ronan Donovan
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 16 - 17)" icon="flask" %}}
 
 \
 [**Lab: Cloud Lab**](lab/)
