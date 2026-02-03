@@ -37,7 +37,7 @@ weight: 600
 
 | | Open to non-affiliated students? | In-person Global Recitations? | Online Global Recitations? | Global&nbsp;Recitation&nbsp;days &&nbsp;times | In-person HTGAA Labs? | Online HTGAA Labs? | Fee for HTGAA Labs? | <span style="white-space:nowrap; padding:0 2rem;">Lab days & times</span> | Open lab space available? | Website |
 | --- | :---: | :---: | :---: | --- | :---: | :---: | :---: | --- | :---: | :---: |
-| <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations:<br>&emsp; We 5-6pm ET<br>Office Hours:<br>&emsp; on request | YES | YES | No | typically Th & Fr | No | |
+| <a href="#" class="img-select" id="mitharvard">MIT / Harvard (Cambridge, USA)</a>| No | YES | YES | Class Recitations:<br>&emsp; We 5-6pm ET<br>Office Hours:<br>&emsp; on request | YES | No | No | typically Th & Fr | No | |
 | <a href="#" class="img-select" id="bioclub">BioClub Tokyo</a>| YES | | YES | Class Reviews:<br>&emsp; Th 21:00 JST<br>Homework Reviews:<br>&emsp; Mo 21:00 JST | YES | No | YES | In-person labs: On demand | YES | <a href="https://htgaa.bioclub.tokyo/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="biopunk">Biopunk Lab (San Francisco, USA)</a>| YES | No | YES | Homework Reviews:<br>&emsp; Su 4-6pm PT | YES | No | YES | In-person labs:<br>&emsp; M, W, Th 6-9pm PT | YES | <a href="https://biopunklab.com/">{{%icon external-link-alt%}}</a> |
 | <a href="#" class="img-select" id="bugss">BUGSS (Baltimore, USA)</a>| YES | YES | YES | Homework Reviews:<br>&emsp; Th 6-8pm ET | YES | No | YES | In-person labs:<br>&emsp; Su 1-5pm ET | YES | <a href="https://bugssonline.org/">{{%icon external-link-alt%}}</a> |
