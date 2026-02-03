@@ -140,13 +140,17 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-### Assignment (Week 1 Faculty Questions) &mdash; DUE BY START OF FEB 10 LECTURE
+### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
 {{% who-must-do MH="Required" CL="Required" %}}
 
-Answer the questions in each faculty meber's section.
+In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please review both of the following materials:
+1) Review slides from Professors Jacobson and Church.
+2) Review the associated papers that are referenced in the slides. 
+
+In addition, answer the questions in each faculty meber's section:
 
 #### Homework Question from Professor Jacobson:
-*(To be added after lecture)*
+*(To be added soon)*
 
 #### Homework Questions from Dr. LeProust:
 1) What's the most commonly used method for oligo synthesis currently?
@@ -163,15 +167,6 @@ Answer the questions in each faculty meber's section.
    * <https://arpa-h.gov/explore-funding/programs/boss>
    * <https://www.darpa.mil/research/programs/smart-rbc>
    * <https://www.darpa.mil/research/programs/go>
-
---------------------------------------------------------------------------------------------------------------------------------
-
-### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
-
-{{% who-must-do MH="Required" CL="Required" %}}
-In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do both of the following:
-1) Review slides from Professors Jacobson and Church.
-2) Review the associated papers that are referenced in the slides. 
 
 --------------------------------------------------------------------------------------------------------------------------------
 
