@@ -1,7 +1,12 @@
 ---
 title: "Lab (Week 3) — Opentrons Art"
-linkTitle: "Lab"
+linkTitle: "Week 3 Lab (Feb 19 & 20)"
+weight: 130
+description: |
+  "Opentrons Art"
 menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-03/weekicon-opentrons.featured.png"
 ---
 
 <iframe style="width:100%; height:100vh;" src="https://docs.google.com/document/d/e/2PACX-1vQuuL6MRK2B5D_-eBUBO-xSmiHXcNhxcfn0K1dGhucGxs8_zl_4IR4jXuTqKx_wKeMzq3BlFo6ycx-d/pub?embedded=true"></iframe>
