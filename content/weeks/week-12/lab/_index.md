@@ -1,7 +1,12 @@
 ---
 title: "Lab (Week 12) — Bioproduction of Beta-Carotene and Lycopene"
-linkTitle: "Lab"
+linkTitle: "Week 12 Lab (Apr 23 & 24)"
+weight: 220
+description: |
+  **Bioproduction of Beta-Carotene and Lycopene**
 menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-12/weekicon-dnaedit.featured.png"
 ---
 
 <iframe style="width:100%; height:100vh;" src="https://docs.google.com/document/d/e/2PACX-1vSGjV_Tly1WFuB-szsjpMOvEY-wR5Ivhk-47mYQb6C30wQ5dpXNRfD6s35K8MuGCJlZfjl_h7g3yJcv/pub?embedded=true"></iframe>

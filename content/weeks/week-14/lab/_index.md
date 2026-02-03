@@ -1,7 +1,12 @@
 ---
 title: "Lab (Week 14) — Final Project Labwork"
-linkTitle: "Lab"
+linkTitle: "Week 14 Lab (May 7 & 8)"
+weight: 240
+description: |
+  **(Final Project Labwork)**
 menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-14/weekicon-shirt.featured.png"
 ---
 
 ## Schedule Lab Time
