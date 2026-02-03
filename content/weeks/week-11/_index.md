@@ -44,8 +44,9 @@ Ronan Donovan
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Cloud Lab**](lab/)
+
 <br>
 
 {{% /notice %}}

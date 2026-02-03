@@ -44,8 +44,9 @@ Ice Kiattisewee
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Bioproduction**](lab/)
+
 <br>
 
 {{% /notice %}}

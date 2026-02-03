@@ -46,8 +46,9 @@ Waters Corp. Team
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Mass Spectrometry**](lab/)
+
 <br>
 
 {{% /notice %}}

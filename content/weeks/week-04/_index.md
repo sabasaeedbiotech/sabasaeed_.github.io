@@ -44,8 +44,9 @@ Allan Costa
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Protein Design I**](lab/)
+
 <br>
 
 {{% /notice %}}

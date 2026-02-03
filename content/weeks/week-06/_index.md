@@ -44,8 +44,9 @@ Eyal Perry
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Gibson Assembly**](lab/)
+
 <br>
 
 {{% /notice %}}

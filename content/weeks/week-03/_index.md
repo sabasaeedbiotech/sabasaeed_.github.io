@@ -38,8 +38,9 @@ Ronan Donovan, Alex Tran
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Opentrons Art**](lab/)
+
 <br>
 
 {{% /notice %}}

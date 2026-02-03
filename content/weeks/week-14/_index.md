@@ -45,8 +45,9 @@ Suzanne Lee, Christina Agapakis
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: (Final Project work)**](lab/)
+
 <br>
 
 {{% /notice %}}

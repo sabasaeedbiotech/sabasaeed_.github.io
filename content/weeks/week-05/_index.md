@@ -44,8 +44,9 @@ Suvin Sundararajan, Dominika Wawrzyniak
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Protein Design II**](lab/)
+
 <br>
 
 {{% /notice %}}

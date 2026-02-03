@@ -44,8 +44,9 @@ Ben Arias-Almeida, Ice Kiattisewee
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Cell-Free Systems**](lab/)
+
 <br>
 
 {{% /notice %}}

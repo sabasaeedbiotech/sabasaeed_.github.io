@@ -45,8 +45,9 @@ Evan Holbrook, Ren Ramlan
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-<br>
+\
 [**Lab: Neuromorphic Circuits**](lab/)
+
 <br>
 
 {{% /notice %}}
