@@ -144,10 +144,10 @@ Lab Training **(failure to complete this will jeopardize your acceptance into th
 {{% who-must-do MH="Required" CL="Required" %}}
 
 In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please review these materials:
-1) Review slides from Professors Jacobson and Church.
-2) Review the associated papers that are referenced in the slides. 
+1) Lecture 2 slides from Professors Jacobson and Church.
+2) The associated papers that are referenced in those slides.
 
-In addition, answer the questions in each faculty meber's section:
+In addition, answer these questions in each faculty member's section:
 
 #### Homework Question from Professor Jacobson:
 *(To be added soon)*
