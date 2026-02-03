@@ -157,7 +157,7 @@ In addition, answer these questions in each faculty member's section:
 2) Why is it difficult to make oligos longer than 200nt via direct synthesis?
 3) Why can't you make a 2000bp gene via direct oligo synthesis?
 
-#### Homework Questions from George Church:
+#### Homework Question from George Church:
 **Choose ONE** of the following three questions to answer; and please cite AI prompts or paper citations used, if any.
 1) *[Using Google & Prof. Church's slide #4]* &nbsp; What are the 10 essential amino acids in all animals
    and how does this affect your view of the "Lysine Contingency"?
