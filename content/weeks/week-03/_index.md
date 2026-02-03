@@ -16,8 +16,8 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 17)" %}}
 
+<br>
 ***NO LECTURE THIS WEEK!***
-
 <br>
 
 {{% /notice %}}							<!---------- start recitation block ---------->
@@ -38,13 +38,12 @@ Ronan Donovan, Alex Tran
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
+<br>
 [**Lab: Opentrons Art**](lab/)
-
 <br>
 
 {{% /notice %}}
-</div>
-<!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
+</div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
 ## {{% icon list-ol %}} Homework &mdash; DUE BY START OF FEB 24 LECTURE

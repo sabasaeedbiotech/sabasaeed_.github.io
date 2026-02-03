@@ -4,10 +4,8 @@ linkTitle: "Week 13 (Apr 28)"
 weight: 230
 description: |
   **Biodesign & Engineered Living Materials; Frugal Science** (Manu Prakash, David Kong)\
-  **Lab:** (Final Project work)
+  **Lab: (Final Project work)**
 ---
-
-![cover image]()
 
 This week covers designing, programming, and fabricating engineered living materials &mdash; such as self-healing concretes,
 adaptive biofilms, and responsive biomaterials &mdash; by integrating genetic circuit design, materials science, and bioprocess
@@ -17,21 +15,27 @@ engineering.
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
-<div class="notices-sidebyside">
+<div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Apr 28)" %}}
 
-The Lecture recording will be posted here when Zoom releases it.
+**Biodesign & Engineered Living Materials; Frugal Science**\
+Manu Prakash, David Kong
+
+(The recording will be posted here when available)
+
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Apr 29)" %}}
 
-Printing mycelium in the Bambu Labs X1 Carbon 3D printer
+**Printing mycelium in Bambu Labs X1 Carbon 3D printer**\
+Ren Ramlan
 
-The Recitation recording and recitation slides will be posted here when Zoom releases it.
+(The recording and slides will be posted here when available)
+
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
  !--
@@ -39,16 +43,15 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-Visit this week's [**Lab page**](lab/) to see Lab details.
-
+<br>
+[**Lab: (Final Project work)**](lab/)
 <br>
 
 {{% /notice %}}
-</div>
-<!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
+</div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
 ## {{% icon list-ol %}} Homework: Work on your Final Project<br>Present it May 12 (MIT/Harvard) or May 13 (Committed Listeners)

@@ -46,13 +46,12 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
+<br>
 [**Lab: Pipetting**](lab/)
-
 <br>
 
 {{% /notice %}}
-</div>
-<!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
+</div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
 ## {{% icon list-ol %}} Homework &mdash; DUE BY START OF FEB 10 LECTURE

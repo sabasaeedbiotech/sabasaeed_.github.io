@@ -46,13 +46,12 @@ Ice Kiattisewee
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
+<br>
 [**Lab: DNA Gel Art**](lab/)
-
 <br>
 
 {{% /notice %}}
-</div>
-<!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
+</div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
 ## {{% icon list-ol %}} Homework &mdash; DUE FEB 17 2PM ET

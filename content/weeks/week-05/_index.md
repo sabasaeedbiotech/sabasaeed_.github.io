@@ -4,10 +4,8 @@ linkTitle: "Week 5 (Mar 3)"
 weight: 150
 description: |
   **Protein Design Part II** (Pranam Chatterjee, Gabriele Corso)\
-  **Lab:** Protein Design II
+  **Lab: Protein Design II**
 ---
-
-![cover image]()
 
 This week we learn how cutting-edge AI and protein language models are used to design functional proteins and peptides "in silico".
 
@@ -15,21 +13,27 @@ This week we learn how cutting-edge AI and protein language models are used to d
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
-<div class="notices-sidebyside">
+<div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Mar3)" %}}
 
-The Lecture recording will be posted here when Zoom releases it.
+**Protein Design Part II**\
+Pranam Chatterjee, Gabriele Corso
+
+(The recording will be posted here when available)
+
 <!-- replace the above placeholder line with the line (with correct link):
  !--		[:arrow_forward: Class recording](https://mit.zoom.us/rec/share/...)
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Mar4)" %}}
 
-Phage therapy
+**Phage Therapy**\
+Suvin Sundararajan, Dominika Wawrzyniak
 
-The Recitation recording and recitation slides will be posted here when Zoom releases it.
+(The recording and slides will be posted here when available)
+
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
  !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
  !--
@@ -37,16 +41,15 @@ The Recitation recording and recitation slides will be posted here when Zoom rel
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
-{{% /notice %}}
+{{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab" icon="flask" %}}
 
-Visit this week's [**Lab page**](lab/) to see Lab details.
-
+<br>
+[**Lab: Protein Design II**](lab/)
 <br>
 
 {{% /notice %}}
-</div>
-<!--------------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
+</div><!--------------- END STANDARD LECTURE/RECITATION/LAB BLOCK ----------------------->
 
 
 ## {{% icon list-ol %}} Homework &mdash; DUE BY START OF MAR 10 LECTURE
