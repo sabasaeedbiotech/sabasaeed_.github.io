@@ -1,7 +1,12 @@
 ---
 title: "Lab (Week 6) — Gibson Assembly"
-linkTitle: "Lab"
+linkTitle: "Week 6 Lab (Mar 12 & 13)"
+weight: 160
+description: |
+  **Gibson Assembly**
 menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-06/weekicon-gibson.featured.png"
 ---
 
 <iframe style="width:100%; height:100vh;" src="https://docs.google.com/document/d/e/2PACX-1vSqMqA8QkKJu9eOM310hXPj_28e5JKeDNEceKAWwG--3JV_9v510vQguSCiRqvxJVnQ2Gdx2btXpeDT/pub?embedded=true"></iframe>

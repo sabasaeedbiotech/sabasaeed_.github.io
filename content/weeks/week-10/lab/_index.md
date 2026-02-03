@@ -1,7 +1,12 @@
 ---
 title: "Lab (Week 10) — Mass Spectrometry"
-linkTitle: "Lab"
+linkTitle: "Week 10 Lab (Apr 9 & 10)"
+weight: 200
+description: |
+  **Mass Spectrometry**
 menuPre: '<i class="fa-solid fa-flask"></i>'
+images:
+  - "weeks/week-10/weekicon-spectrograph.featured.png"
 ---
 
 #### [View the Lab](https://mitprod-my.sharepoint.com/:w:/g/personal/rcd_mit_edu/IQDlhqnz-kgER4vJnvCZHJU6AXE7ks6cCPw4OpfGvRPo-1s?rtime=M1WLfXpg3kg)
