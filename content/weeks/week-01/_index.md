@@ -185,7 +185,8 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do 
 
 --------------------------------------------------------------------------------------------------------------------------------
 
-{{% expand "## {{% icon book-open %}} Reading & Resources (click to expand)" %}}
+
+<details><summary>{{% icon book-open %}} Reading & Resources (click to expand)</summary>
 
 ### Lab-specific
 - [Unit conversion & significant figures — Crash Course](https://thecrashcourse.com/courses/unit-conversion-significant-figures-crash-course-chemistry-2/)
@@ -204,4 +205,5 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do 
 - [Synopsis of Biological Safety and Security Arrangements](https://centerforhealthsecurity.org/sites/default/files/2023-02/synopsisofbiologicalsafetyandsecurityarrangements-112915.pdf) (Gronvall & Rozo, 2015): This report describes biosafety and biosecurity rules and regulations in many countries
 - [Rooftop Solar and the Four Levers of Social Change](https://ethanzuckerman.com/2016/03/25/rooftop-solar-and-the-four-levers-of-social-change/): A blog post from Ethan Zuckerman considering different types of ways of regulating behavior, adopted in part from Lawrence Lessig's book: Code 2.0, and explored in the context of energy consumption and production
 
-{{% /expand %}}
+
+</details>
