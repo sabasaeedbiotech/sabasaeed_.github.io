@@ -8,4 +8,4 @@ weight: 20
 {{< children type="card" description="true" >}}
 </div>
 
-[## Switch to viewing Labs](/labs/)
+## [Switch to viewing Labs](/labs/)

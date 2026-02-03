@@ -8,4 +8,4 @@ hidden: true
 </div>
 
 
-[## Switch to viewing Lectures/Recitations](/weeks/)
+## [Switch to viewing Lectures/Recitations](/weeks/)
