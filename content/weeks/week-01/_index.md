@@ -144,11 +144,11 @@ Answer the questions in each faculty meber's section.
 
 #### Homework Questions from George Church:
 **Choose ONE** of the following three questions to answer; and please cite AI prompts or paper citations used, if any.
-1) *[Using Google & Prof. Church's slide #4]* What are the 10 essential amino acids in all animals and how does this affect your
-   view of the "Lysine Contingency"?
-2) *[Given slides #2 & 4 (`AA`:`NA` and `NA`:`NA` codes)]* What code would you suggest for `AA`:`AA` interactions?
-3) *[(Advanced students)]* Given the one paragraph abstracts for these *real 2026* grant programs sketch a response to one of them
-   or devise one of your own: 
+1) *[Using Google & Prof. Church's slide #4]* &nbsp; What are the 10 essential amino acids in all animals
+   and how does this affect your view of the "Lysine Contingency"?
+2) *[Given slides #2 & 4 (`AA`:`NA` and `NA`:`NA` codes)]* &nbsp; What code would you suggest for `AA`:`AA` interactions?
+3) *[(Advanced students)]* &nbsp; Given the one paragraph abstracts for these *real 2026* grant programs
+   sketch a response to one of them or devise one of your own: 
    * <https://arpa-h.gov/explore-funding/programs/boss>
    * <https://www.darpa.mil/research/programs/smart-rbc>
    * <https://www.darpa.mil/research/programs/go>
