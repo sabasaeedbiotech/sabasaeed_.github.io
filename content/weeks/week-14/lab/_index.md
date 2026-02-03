@@ -9,6 +9,8 @@ images:
   - "weeks/week-14/weekicon-shirt.featured.png"
 ---
 
-## Schedule Lab Time
+## No Lab Assignment this week
+
+## schedule Lab time for Final Project?
 
 If your final project requires lab work, you can schedule a block of lab time this week.
