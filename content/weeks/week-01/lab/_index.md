@@ -1,9 +1,14 @@
 ---
 title: "Lab (Week 1) — Introduction to Pipetting and Dilutions"
-linkTitle: "Lab"
+linkTitle: "Week 1 Lab (Feb 5 & 6)"
+weight: 110
 menuPre: '<i class="fa-solid fa-flask"></i>'
 params:
   math: true
+images:
+  - "../weekicon-pipette.featured.png"
+description: |
+  **Introduction to Pipetting and Dilutions**
 ---
 
 ![cover image](lab-scene.jpg)
