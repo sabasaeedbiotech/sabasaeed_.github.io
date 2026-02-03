@@ -158,9 +158,9 @@ Answer each section.
 ### Assignment (Week 2 Lecture Prep) &mdash; DUE BY START OF FEB 10 LECTURE
 
 {{% who-must-do MH="Required" CL="Required" %}}
-In preparation for Week 2's lecture on “DNA Read, Write, and Edit," do both of the following:
-1) Please review slides from Professors Jacobson and Church.
-2) Please review the associated papers that are referenced in the slides. 
+In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please do both of the following:
+1) Review slides from Professors Jacobson and Church.
+2) Review the associated papers that are referenced in the slides. 
 
 --------------------------------------------------------------------------------------------------------------------------------
 
