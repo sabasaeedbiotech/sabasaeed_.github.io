@@ -145,7 +145,7 @@ In addition, answer these questions in each faculty member's section:
 #### Homework Question from Professor Jacobson:
 *(To be added soon)*
 
-#### Homework Questions from Dr. LeProust: [[Lecture 2 slides]](../week-02/slides-lecture-2-leproust.pdf)
+#### Homework Questions from Dr. LeProust:
 1) What's the most commonly used method for oligo synthesis currently?
 2) Why is it difficult to make oligos longer than 200nt via direct synthesis?
 3) Why can't you make a 2000bp gene via direct oligo synthesis?
