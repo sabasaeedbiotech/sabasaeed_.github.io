@@ -40,6 +40,10 @@ The markdown you write is processed using the [Hugo Relearn Theme](https://mcshe
 * For organization, you can group related pages into directories and use [children](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/children/) to automatically display titles & optional descriptions of all pages below in various formats.  We also provide a custom version of it, `{{%/* childrenof path="/projects" ... */%}}` which takes all the same parameters as `children` but only lists children which are underneath your specified `path`.
 * To guide the reader's focus, use [expand/collapse](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/expand/) and [tabs](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/tabs/).
 * You might have occasion to write [chemical formulae](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/math/index.html#chemical-formulae) (part of the [math](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/math/) package)
+  * Tip: if you use chemical formulae or other math expressions on a page, put this: <code>{{%/*math*/%}}{{%/*/math*/%}}</code>
+    somewhere in that page so that the system will automatically load the math package (otherwise you have to
+    [load it yourself](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/math/#force-loading-of-the-mathjax-library)
+    on that page (put the "yaml" version in the page's front matter).
 * [mermaid](https://mcshelby.github.io/hugo-theme-relearn/shortcodes/mermaid/) makes it easy to create all sorts of diagrams. (Very detailed documentation is also in the [official docs](https://docs.mermaidchart.com/mermaid-oss/syntax/flowchart.html) -- find your desired diagram type in the left nav bar)
 {{% expand "Mermaid diagram inside too small a box?  Expand this." %}}
 If the diagram the box is in is too small, here is a markdown snippet to make it larger (put your diagram inside the mermaid section, and pick your own scale factor):
@@ -94,6 +98,7 @@ If a page is in a `{{%/* children type="card" */%}}` (or `childrenof`) card list
 #### Good Practices
 * Get content in first – just type text! – then add markdown for formatting later.
 * Add/change a bit at a time; save ("Commit") often and view the results right away.
+* Only make changes to one file at a time (don't have multiple tabs open trying to edit simultaneously).
 * Browse & copy markdown/layout tricks freely from anyone &mdash; *BUT NOT CONTENT!*
 * Need some markdown tips?  See the [HTGAA Editing Guide](/editing-guide/), which also links to a
   [Markdown Cheat Sheet](https://markdownguide.offshoot.io/cheat-sheet/) and

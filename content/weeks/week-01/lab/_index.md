@@ -7,12 +7,11 @@ description: |
 menuPre: '<i class="fa-solid fa-flask"></i>'
 images:
   - "weeks/week-01/weekicon-pipette.featured.png"
-params:
-  math: true
 ---
 
 ![cover image](lab-scene.jpg)
 
+{{%math%}}{{%/math%}}
 
 # Overview
 
@@ -160,3 +159,6 @@ You must watch or be able to understand the following videos:
 {{% button href="https://docs.google.com/spreadsheets/d/e/2PACX-1vTfGhBxYIAAl3VHkHoIEYCj_xRIHwu0-CcuT146u5OGsBXlodghFisqgQp4_aYba1zbri_gbqkiHhCX/pubhtml?gid=2081839977&single=true" icon="arrow-up-right-from-square" style="grey" %}} Lab Inventory {{% /button %}}
 {{% button href="https://docs.google.com/document/d/e/2PACX-1vRjQYzhcey8OClMPoS5oDHC1nhW0KlswGN98I9kHKSfqET2T3OLMbOTfaONyV5i05cXt6ov40orzLPg/pub" icon="arrow-up-right-from-square" style="orange" %}} Lab Prep / TA Manual {{% /button %}}
 </div>
+
+params:
+  math: true
