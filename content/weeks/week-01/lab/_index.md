@@ -11,8 +11,6 @@ images:
 
 ![cover image](lab-scene.jpg)
 
-{{%math%}}{{%/math%}}
-
 # Overview
 
 ## Objective
@@ -160,5 +158,4 @@ You must watch or be able to understand the following videos:
 {{% button href="https://docs.google.com/document/d/e/2PACX-1vRjQYzhcey8OClMPoS5oDHC1nhW0KlswGN98I9kHKSfqET2T3OLMbOTfaONyV5i05cXt6ov40orzLPg/pub" icon="arrow-up-right-from-square" style="orange" %}} Lab Prep / TA Manual {{% /button %}}
 </div>
 
-params:
-  math: true
+{{%math%}}{{%/math%}}
