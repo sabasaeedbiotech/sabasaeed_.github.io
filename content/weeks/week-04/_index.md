@@ -36,10 +36,10 @@ Allan Costa
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 26 - 27)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 26 - 27)" %}}
 
 \
-[**Lab: Protein Design I**](lab/)
+[**{{% icon "flask" %}} Lab: Protein Design I**](lab/)
 
 <br>
 

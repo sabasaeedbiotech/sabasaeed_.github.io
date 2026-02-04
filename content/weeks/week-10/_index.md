@@ -38,10 +38,10 @@ Waters Corp. Team
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 9 - 10)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 9 - 10)" %}}
 
 \
-[**Lab: Mass Spectrometry**](lab/)
+[**{{% icon "flask" %}} Lab: Mass Spectrometry**](lab/)
 
 <br>
 

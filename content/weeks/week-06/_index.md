@@ -36,10 +36,10 @@ Eyal Perry
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 12 - 13)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 12 - 13)" %}}
 
 \
-[**Lab: Gibson Assembly**](lab/)
+[**{{% icon "flask" %}} Lab: Gibson Assembly**](lab/)
 
 <br>
 

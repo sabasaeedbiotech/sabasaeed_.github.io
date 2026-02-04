@@ -38,10 +38,10 @@ Ren Ramlan
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 30 - May 1)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 30 - May 1)" %}}
 
 \
-[**Lab: (Final Project work)**](lab/)
+[**{{% icon "flask" %}} Lab: (Final Project work)**](lab/)
 
 <br>
 

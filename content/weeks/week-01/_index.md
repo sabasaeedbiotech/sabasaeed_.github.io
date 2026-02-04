@@ -39,10 +39,10 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 5 - 6)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 5 - 6)" %}}
 
 \
-[**Lab: Pipetting**](lab/)
+[**{{% icon "flask" %}} Lab: Pipetting**](lab/)
 
 <br>
 

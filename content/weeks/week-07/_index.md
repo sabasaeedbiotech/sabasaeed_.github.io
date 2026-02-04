@@ -37,10 +37,10 @@ Evan Holbrook, Ren Ramlan
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 19 - 20)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 19 - 20)" %}}
 
 \
-[**Lab: Neuromorphic Circuits**](lab/)
+[**{{% icon "flask" %}} Lab: Neuromorphic Circuits**](lab/)
 
 <br>
 

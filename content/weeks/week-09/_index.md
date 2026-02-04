@@ -36,10 +36,10 @@ Ben Arias-Almeida, Ice Kiattisewee
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 2 - 3)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 2 - 3)" %}}
 
 \
-[**Lab: Cell-Free Systems**](lab/)
+[**{{% icon "flask" %}} Lab: Cell-Free Systems**](lab/)
 
 <br>
 

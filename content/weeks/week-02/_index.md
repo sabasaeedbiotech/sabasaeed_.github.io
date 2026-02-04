@@ -40,10 +40,10 @@ Ice Kiattisewee
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 12 - 13)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 12 - 13)" %}}
 
 \
-[**Lab: DNA Gel Art**](lab/)
+[**{{% icon "flask" %}} Lab: DNA Gel Art**](lab/)
 
 <br>
 

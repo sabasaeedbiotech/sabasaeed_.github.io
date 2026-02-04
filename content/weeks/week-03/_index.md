@@ -36,10 +36,10 @@ Ronan Donovan, Alex Tran
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 19 - 20)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Feb 19 - 20)" %}}
 
 \
-[**Lab: Opentrons Art**](lab/)
+[**{{% icon "flask" %}} Lab: Opentrons Art**](lab/)
 
 <br>
 

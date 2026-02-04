@@ -36,10 +36,10 @@ Ice Kiattisewee
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 23 - 24)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 23 - 24)" %}}
 
 \
-[**Lab: Bioproduction**](lab/)
+[**{{% icon "flask" %}} Lab: Bioproduction**](lab/)
 
 <br>
 

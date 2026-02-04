@@ -40,10 +40,10 @@ description: |
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab" icon="flask" %}}
+{{% notice style="magenta" title="Lab" %}}
 
 <br>
-[**Lab:   **](lab/)
+[**{{% icon "flask" %}} Lab:   **](lab/)
 <br>
 
 {{% /notice %}}

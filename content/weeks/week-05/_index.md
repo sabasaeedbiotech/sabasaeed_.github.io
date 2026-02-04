@@ -36,10 +36,10 @@ Suvin Sundararajan, Dominika Wawrzyniak
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 5 - 6)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Mar 5 - 6)" %}}
 
 \
-[**Lab: Protein Design II**](lab/)
+[**{{% icon "flask" %}} Lab: Protein Design II**](lab/)
 
 <br>
 

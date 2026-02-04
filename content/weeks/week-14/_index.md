@@ -38,7 +38,7 @@ Suzanne Lee, Christina Agapakis
 {{% notice style="magenta" title="Lab (Thurs-Fri, May 7 - 8)" %}}
 
 \
-[**{{% icon "flask" %}}Lab: (Final Project work)**](lab/)
+[**{{% icon "flask" %}} Lab: (Final Project work)**](lab/)
 
 <br>
 

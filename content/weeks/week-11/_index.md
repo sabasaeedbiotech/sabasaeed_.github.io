@@ -36,10 +36,10 @@ Ronan Donovan
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 16 - 17)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, Apr 16 - 17)" %}}
 
 \
-[**Lab: Cloud Lab**](lab/)
+[**{{% icon "flask" %}} Lab: Cloud Lab**](lab/)
 
 <br>
 
