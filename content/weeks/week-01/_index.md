@@ -15,6 +15,11 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
+<!-- POSTING ZOOM: in each block remove the "will be posted" line add these two lines between title & speakers:
+ !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)\
+ !--		[(:computer:Slides)](https://docs.google.com/presentation/d/e/...)\
+ !-- to get the slides url, in google slides/docs/sheets: File => Share => Publish to Web & paste the provided URL
+ !-- as the () links here. -->
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
@@ -24,11 +29,6 @@ David Kong\
 George Church\
 Joe Jacobson
 
-<!-- replace the above placeholder line with the line (with correct link):
- !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)
- !-- if you feel like it you can also list 2-3 of the main topics covered. -->
-<!-- on the off chance we have slides, link them here as well. -->
-
 {{% /notice %}}							<!---------- start recitation block ---------->
 {{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
@@ -36,13 +36,6 @@ Joe Jacobson
 Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 
 (The recording and slides will be posted here when available)
-
-<!-- replace the above "will be posted" line with the below two blank-line-separated lines:
- !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)
- !--
- !--		[(:computer:Slides)](https://docs.google.com/presentation/d/e/...)
- !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
- !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab (Thurs-Fri, Feb 5 - 6)" icon="flask" %}}
