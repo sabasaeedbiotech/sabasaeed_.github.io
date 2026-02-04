@@ -35,10 +35,10 @@ Suzanne Lee, Christina Agapakis
 (The recording and slides will be posted here when available)
 
 {{% /notice %}}							<!---------- start lab block ---------->
-{{% notice style="magenta" title="Lab (Thurs-Fri, May 7 - 8)" icon="flask" %}}
+{{% notice style="magenta" title="Lab (Thurs-Fri, May 7 - 8)" %}}
 
 \
-[**Lab: (Final Project work)**](lab/)
+[**{{% icon <icon-name> %}}Lab: (Final Project work)**](lab/)
 
 <br>
 
