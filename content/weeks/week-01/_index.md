@@ -19,13 +19,13 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 {{% notice style="blue" title="Lecture (Tues, Feb 3)" %}}
 
 **Principles & Practices**\
-[[:arrow_forward: Lecture Recording]](https://mit.zoom.us/rec/share/C43WV58egtd4n05TD_aI1KA7_hspIt1Dlq9UcCEfImSxvhp35FwI-IyIKssNbUef.G9Bl0_zkLJRca4RZ)\
+[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/C43WV58egtd4n05TD_aI1KA7_hspIt1Dlq9UcCEfImSxvhp35FwI-IyIKssNbUef.G9Bl0_zkLJRca4RZ)\
 David Kong\
 George Church\
 Joe Jacobson
 
 <!-- replace the above placeholder line with the line (with correct link):
- !--		[[:arrow_forward: Class recording]](https://mit.zoom.us/rec/share/...)
+ !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 <!-- on the off chance we have slides, link them here as well. -->
 
@@ -38,9 +38,9 @@ Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 (The recording and slides will be posted here when available)
 
 <!-- replace the above "will be posted" line with the below two blank-line-separated lines:
- !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
+ !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)
  !--
- !--		[:computer: Recitation slides](https://docs.google.com/presentation/d/e/...)
+ !--		[(:computer:Slides)](https://docs.google.com/presentation/d/e/...)
  !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
  !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
