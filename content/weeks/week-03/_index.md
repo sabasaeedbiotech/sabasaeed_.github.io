@@ -13,6 +13,12 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 
 
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
+<!-- POSTING ZOOM/SLIDES: in each block remove the "will be posted" line add these two lines between title & speakers:
+ !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)\
+ !--		[(:computer:Slides)](https://docs.google.com/presentation/d/e/...)\
+ !--	or put	[[slides]](https://docs.google.com/presentation/d/e/...)\	after the lecturer's name
+ !-- to get the slides url, in google slides/docs/sheets: File => Share => Publish to Web & paste the provided URL
+ !-- as the () links here. -->
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
 {{% notice style="blue" title="Lecture (Tues, Feb 17)" %}}
 
@@ -28,13 +34,6 @@ This week we get hands-on (or at least code-on) with pipetting robots.
 Ronan Donovan, Alex Tran
 
 (The recording and slides will be posted here when available)
-
-<!-- replace the above "will be posted" line with the below two blank-line-separated lines:
- !--		[:arrow_forward: Recitation recording](https://mit.zoom.us/rec/share/...)
- !--
- !--		[:computer: Recitation slides](https://docs.google.com/presentation/d/e/...)
- !-- to get the slides url, in google slides/docs/sheets: File -> Share -> Publish to Web & paste the provided URL as the () links here.
- !-- if you feel like it you can also list 2-3 of the main topics covered. -->
 
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab (Thurs-Fri, Feb 19 - 20)" icon="flask" %}}

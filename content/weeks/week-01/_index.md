@@ -18,6 +18,7 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 <!-- POSTING ZOOM: in each block remove the "will be posted" line add these two lines between title & speakers:
  !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)\
  !--		[(:computer:Slides)](https://docs.google.com/presentation/d/e/...)\
+ !--	or put	[[slides]](https://docs.google.com/presentation/d/e/...)\	after the lecturer's name
  !-- to get the slides url, in google slides/docs/sheets: File => Share => Publish to Web & paste the provided URL
  !-- as the () links here. -->
 <div class="notices-sidebyside">				<!---------- start lecture block ---------->
