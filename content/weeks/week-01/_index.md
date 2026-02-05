@@ -145,7 +145,7 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please rev
 
 In addition, answer these questions in each faculty member's section:
 
-#### Homework Question from Professor Jacobson: [[Lecture 2 slides]](../week-02/slides-lecture-2-jacobson.pdf)
+#### Homework Questions from Professor Jacobson: [[Lecture 2 slides]](../week-02/slides-lecture-2-jacobson.pdf)
 1) Nature's machinery for copying DNA is called polymerase. What is the error rate of polymerase? How does this compare to the
    length of the human genome. How does biology deal with that discrepancy?
 2) How many different ways are there to code (DNA nucleotide code) for an average human protein? In practice what are some of the
