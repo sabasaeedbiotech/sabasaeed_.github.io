@@ -145,8 +145,11 @@ In preparation for Week 2's lecture on “DNA Read, Write, and Edit," please rev
 
 In addition, answer these questions in each faculty member's section:
 
-#### Homework Question from Professor Jacobson:
-*(To be added soon)*
+#### Homework Question from Professor Jacobson: [[Lecture 2 slides]](../week-02/slides-lecture-2-jacobson.pdf)
+1) Nature's machinery for copying DNA is called polymerase. What is the error rate of polymerase? How does this compare to the
+   length of the human genome. How does biology deal with that discrepancy?
+2) How many different ways are there to code (DNA nucleotide code) for an average human protein? In practice what are some of the
+   reasons that all of these different codes don't work to code for the protein of interest?
 
 #### Homework Questions from Dr. LeProust: [[Lecture 2 slides]](../week-02/slides-lecture-2-leproust.pdf)
 1) What's the most commonly used method for oligo synthesis currently?

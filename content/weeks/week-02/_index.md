@@ -25,8 +25,8 @@ This week explores the **read–write–edit** toolkit: sequencing and synthesis
 {{% notice style="blue" title="Lecture (Tues, Feb 10)" %}}
 
 **DNA Read, Write, & Edit**\
-George Church [[slides]](slides-lecture-2-church.pdf)\
-Joe Jacobson\
+George Church  [[slides]](slides-lecture-2-church.pdf)\
+Joe Jacobson   [[slides]](slides-lecture-2-jacobson.pdf)\
 Emily Leproust [[slides]](slides-lecture-2-leproust.pdf)
 
 (The recording will be posted here when available)
