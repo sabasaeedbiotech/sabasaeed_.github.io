@@ -38,8 +38,6 @@ Joe Jacobson
 [(:computer:Slides)](slides-recitation-1.pdf)\
 Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 
-(The recording and slides will be posted here when available)
-
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab (Thurs-Fri, Feb 5 - 6)" %}}
 
