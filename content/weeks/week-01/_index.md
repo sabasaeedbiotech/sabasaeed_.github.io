@@ -34,6 +34,7 @@ Joe Jacobson
 {{% notice style="cyan" title="Recitation (Wed, Feb 4)" %}}
 
 **Principles, Ethics, Practices**\
+[(:computer:Slides)](slides-recitation-1.pdf)\
 Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
 
 (The recording and slides will be posted here when available)
