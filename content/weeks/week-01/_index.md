@@ -36,7 +36,10 @@ Joe Jacobson
 **Principles, Ethics, Practices**\
 [(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/kgR29Xks7fOXkzhgff6QPXoEGqa1-9jITK6pj44sBwky728XF8revY-lfFPDx69L.5NhD1v4zzQ4HItQi?startTime=1770243177000)
 [(:computer:Slides)](slides-recitation-1.pdf)\
-Ronan Donovan, Suvin Sundararajan, Subastian Kamau, Greg Galperin
+Ronan Donovan\
+Suvin Sundararajan\
+Subastian Kamau\
+Greg Galperin
 
 {{% /notice %}}							<!---------- start lab block ---------->
 {{% notice style="magenta" title="Lab (Thurs-Fri, Feb 5 - 6)" %}}
