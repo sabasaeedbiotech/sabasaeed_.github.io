@@ -177,6 +177,11 @@ In addition, answer these questions in each faculty member's section:
 2. As with all assignments in HTGAA, be sure to write up every part of this Homework on your HTGAA website in order to receive credit.
 
 
+> [!important]
+> For ***this week only***, once your homework is complete and written up on your HTGAA website (and you've checked your published
+> website at pages.htgaa.org and are happy with it), fill out the Homework 1 Completion form which David emailed out just after
+> Lecture 1.  This Google form expresses your interest in continuing with the course; without it you will not be accepted in HTGAA!
+
 --------------------------------------------------------------------------------------------------------------------------------
 
 {{% expand "## {{% icon book-open %}} Reading & Resources (click to expand)" %}}

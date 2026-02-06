@@ -61,7 +61,7 @@ For even more advanced customization you can define your own shortcodes, define 
 
 
 ## New pages
-Typically you'll want to have a new directory for each new page, and put the markdown you write for that page in `_index.md` in that directory.  The `_index.md` files should all start with a simple header which looks something like this simple one:
+Typically you'll want to have a new directory for each new page, and put the markdown you write for that page in `_index.md` in that directory.  The directory name you choose won't appear on your published pages, it's just for your personal reference.  The `_index.md` files should all start with a simple header which looks something like this simple one:
 ```
 ---
 title: 'Title for This Page'
