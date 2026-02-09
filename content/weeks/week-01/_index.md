@@ -68,7 +68,8 @@ Ethics, safety, and security are essential considerations throughout (and beyond
 
 {{% notice style="primary" icon="question" title="Questions?" %}}
 MIT / Harvard students: **htgaa2026-TAs@media.mit.edu**\
-Global students: **htgaa2026-globalTAs@media.mit.edu**
+Global students: **htgaa2026-globalTAs@media.mit.edu**\
+Need help with webpages? [**Editing/Publishing Category**](https://forum.htgaa.org/c/general/editing-publishing/26) on forum.htgaa.org
 {{% /notice %}}
 
 ### Class Assignment &mdash; DUE BY START OF FEB 10 LECTURE
