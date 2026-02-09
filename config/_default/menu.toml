@@ -5,6 +5,11 @@
   identifier = 'resources-root'      # lets the rest of these entries nest beneath this one
   weight = 1                         # this label shows; clicking expands
 [[resources]]
+  name = "HTGAA Forum"
+  url  = "https://forum.htgaa.org/"
+  parent = 'resources-root'
+  weight = 100
+[[resources]]
   name = "Editing Guide"
   url  = "https://pages.htgaa.org/2026a/course-pages/editing-guide/"
   parent = 'resources-root'
