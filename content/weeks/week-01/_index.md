@@ -13,7 +13,6 @@ This week lays the foundation for ethics, safety, and governance in biotechnolog
 
 <!--more--><!--this marks the end of "description" text-->
 
-
 <!-------------------- BEGIN STANDARD LECTURE/RECITATION/LAB BLOCK ---------------------->
 <!-- POSTING ZOOM: in each block remove the "will be posted" line add these two lines between title & speakers:
  !--		[(:arrow_forward:Recording)](https://mit.zoom.us/rec/share/...)\
